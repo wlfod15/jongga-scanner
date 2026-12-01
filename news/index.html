@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <meta name="theme-color" content="#FBF8F1" />
 <title>교과서가 쉬워지는 초등 지식 신문 3종 · 바빠맘 공구 가이드</title>
-<meta name="description" content="청림 《교과서가 쉬워지는 초등 지식 신문》 과학·논술·역사 3종 세트. 최신 뉴스와 교과서를 한 장에 붙인 3단계 문해력 신문입니다. 정가 54,000원 → 공구가 37,800원, 무료배송. 12월 3일~9일 오전 9시." />
+<meta name="description" content="청림 《교과서가 쉬워지는 초등 지식 신문》 과학·논술·역사 3종 세트. 교과 배경지식에 요약정리, 논술까지. 핵심 키워드 찾기 → 문단 한 문장 요약 → 짧은 글짓기 → 찬반 입론서 → 평론까지 단계별 글쓰기. 정가 54,000원 → 공구가 37,800원, 무료배송. 12월 3일~9일 오전 9시." />
 <meta property="og:title" content="교과서가 쉬워지는 초등 지식 신문 3종 · 바빠맘 공구 가이드" />
 <meta property="og:description" content="기사 하나에 교과서 한 단원이 붙어 있는 신문. 과학·논술·역사 3권, 37,800원." />
 <meta property="og:image" content="https://wlfod15.github.io/jongga-scanner/assets/news_buy_banner.png" />
@@ -79,6 +79,24 @@
   .callout.ok{background:var(--green-soft);border:1px solid var(--green-line);color:#215845}
   .callout.ok strong{color:#17634C}
   .callout.note{background:var(--gold-soft);border:1px solid var(--gold-line)}
+
+  /* 교과 배경지식 + 논술 + 요약정리 */
+  .chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:16px 0 0}
+  .chips span{background:#fff;border:1px solid var(--line2);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:800;color:var(--navy);line-height:1.5;letter-spacing:-0.2px}
+  .chips i{font-style:normal;color:var(--muted);font-weight:800;font-size:13px}
+
+  /* 단계별 글쓰기 */
+  .step{display:grid;grid-template-columns:27px 1fr;gap:10px;padding:16px 0;border-bottom:1px dashed var(--line)}
+  .step:first-of-type{padding-top:2px}
+  .step:last-of-type{border-bottom:0;padding-bottom:0}
+  .step .num{width:27px;height:27px;border-radius:50%;background:var(--navy);color:#fff;font-size:13.5px;font-weight:900;
+       display:flex;align-items:center;justify-content:center;line-height:1;margin-top:2px;font-family:inherit}
+  .step h3{margin:0 0 6px;font-size:16px}
+  .step p{font-size:15.5px;line-height:1.9;margin:0}
+  .step .figure{margin:11px 0 0}
+  .step .figure figcaption{text-align:left;margin:8px 1px 0}
+  .ribbon{display:inline-block;background:var(--red-soft);border:1px solid #F1D6D1;color:var(--red-d);border-radius:999px;
+       padding:3px 10px;font-size:12px;font-weight:800;margin-bottom:10px;line-height:1.6}
 
   .btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:58px;padding:0 18px;
        border-radius:15px;background:linear-gradient(135deg,#D94C41 0%,#C8342B 55%,#B12B23 100%);
@@ -240,8 +258,20 @@
     내 생각을 한 줄 써 보는 것까지<br />
     한 세트로 묶여 있습니다.</p>
 
-    <div class="callout quote" style="margin-top:16px">
-      <div class="ttl">✍️ 이건 제 생각인데요</div>
+    <div class="chips">
+      <span>교과 배경지식</span><i>+</i><span>논술</span><i>+</i><span>요약정리</span>
+    </div>
+    <p class="small" style="margin-top:9px">이 세 가지가 한 권에 다 들어 있어요.</p>
+
+    <div class="callout quote" style="margin-top:18px">
+      <div class="ttl">✍️ 국문과 출신 엄마의 판정</div>
+      <p>제가 국문과라 논술 쬐금 아는데,<br />
+      이것보다 글쓰기 체계적으로<br />
+      알려주는 학원 자체가 없어요.</p>
+    </div>
+
+    <div class="callout note" style="margin-top:12px">
+      <div class="ttl">💡 이건 제 생각인데요</div>
       <p>저는 이 3권만 따라가도<br />
       초등까지는 논술학원 안 보내도 되겠다<br />
       싶었어요. 순서가 워낙 또렷해서요.</p>
@@ -253,6 +283,198 @@
     <a class="btn" href="https://item.gmarket.co.kr/Item?goodscode=4915437941" target="_blank" rel="noopener">👉 지마켓에서 바로 구매 <span class="ar">→</span></a>
     <p class="btn-sub"><strong style="color:var(--ink)">정가 54,000원 → 37,800원 (30%)</strong><br />
     3권 세트 무료배송 · 12월 3일(목) ~ 9일(수) 오전 9시</p>
+  </section>
+
+  <!-- 교과서 요약정리법 -->
+  <section class="card">
+    <span class="ribbon">교과서 요약정리법</span>
+    <h2><span class="ico">📝</span><span>교과서 요약정리법을<br />알려주는 초등 논술 교재예요</span></h2>
+    <p>교과서 배경지식은 따로,<br />
+    논술은 또 따로 챙기다 지쳤는데<br />
+    이건 한 권에 다 넣어놨어요.</p>
+
+    <h3 style="margin-top:18px">19년차 초등학교 선생님이<br />어려운 단원만 뽑았어요</h3>
+    <p>아이들이 교과서에서 어려워하는<br />
+    단원만 골라 만든 책이에요.<br />
+    교과서 내용을 이야기로 살펴보고,<br />
+    요약 정리 후 논술까지<br />
+    아이 혼자 할 수 있는 책입니다.</p>
+
+    <figure class="figure">
+      <a class="shot" href="assets/news_real_teacher.jpg" data-zoom="1" data-cap="19년차 초등학교 선생님이 아이들이 어려워하는 단원만 뽑아 만든 책">
+        <img src="assets/news_real_teacher.jpg" width="1000" height="1217" loading="lazy" decoding="async"
+             alt="교과서 단원 표와 이야기 본문이 실린 실물 페이지 — ‘19년차 초등학교 선생님이 아이들이 교과서에서 어려워 하는 단원만 뽑아 만든 책’" />
+        <span class="badge">눌러서 크게 보기</span>
+      </a>
+      <figcaption style="text-align:left">“19년차 초등학교 선생님이<br />아이들이 교과서에서 어려워 하는<br />단원만 뽑아 만든 책인데요”<br />
+      “교과서 내용을 이야기로 살펴보고<br />요약 정리 후 논술까지<br />아이 혼자 할 수 있는 책이에요”</figcaption>
+    </figure>
+
+    <h3 style="margin-top:22px">교과 내용이 학기 별로 정리되어 있어요</h3>
+    <p>세 권 뒷표지에<br />
+    3학년 2학기부터 6학년 1학기까지<br />
+    어느 단원을 어느 책에서 만나는지<br />
+    학기별로 다 적혀 있습니다.</p>
+
+    <figure class="figure">
+      <a class="shot" href="assets/news_real_backs.jpg" data-zoom="1" data-cap="3권 뒷표지 — 교과 내용이 학기 별로 정리되어 있어요">
+        <img src="assets/news_real_backs.jpg" width="1000" height="1216" loading="lazy" decoding="async"
+             alt="과학·논술·역사 신문 3권의 뒷표지를 나란히 펼친 실물 사진 — 학년·학기별 교과 단원이 정리되어 있음" />
+        <span class="badge">눌러서 크게 보기</span>
+      </a>
+      <figcaption style="text-align:left">요렇게 교과 내용이<br />학기 별로 정리되어 있어요 😉<br />
+      과학은 4-1부터, 논술·역사는 3-2부터<br />
+      6-1까지 학기 별로 담았어요.</figcaption>
+    </figure>
+
+    <div class="callout ok" style="margin-top:6px">
+      <div class="ttl">✅ 단원 별 배경지식을 익숙한 소재로</div>
+      <p>각 교과 단원 별 배경지식을<br />
+      아이들에게 익숙한 소재의 이야기로 연결했어요.<br />
+      일단 재미가 있구요.<br />
+      조선 라이더스의 효종갱 배달 이야기로<br />
+      '기업의 합리적 선택'을 만나는 식입니다.</p>
+    </div>
+  </section>
+
+  <!-- 단계별 글쓰기 -->
+  <section class="card">
+    <span class="ribbon">단계 별 글쓰기</span>
+    <h2><span class="ico">✍️</span><span>단계별로 글쓰기를 배워요</span></h2>
+    <p>이 책은 단계 별 글쓰기를 배울 수 있는데요.<br />
+    지문에서 핵심 키워드를 찾는 것부터<br />
+    평론까지 순서가 딱 정해져 있어요.<br />
+    그래서 아이가 혼자서도 다음 단계로 넘어갑니다.</p>
+
+    <div style="margin-top:14px">
+      <div class="step">
+        <div class="num">1</div>
+        <div>
+          <h3>지문에서 핵심 키워드 찾기</h3>
+          <p>처음엔 지문에서 핵심 키워드를<br />찾는 훈련을 하구요.</p>
+          <figure class="figure">
+            <a class="shot" href="assets/news_real_keyword.jpg" data-zoom="1" data-cap="‘조선 라이더스, 효종갱 배달 시작!’ — 관련 단원 6-1 기업의 합리적 선택 · 어휘 통통 ‘독점과 과점’">
+              <img src="assets/news_real_keyword.jpg" width="1000" height="1215" loading="lazy" decoding="async"
+                   alt="조선 라이더스 효종갱 배달 시작 기사와 독점과 과점 어휘 코너가 실린 실물 페이지" />
+              <span class="badge">눌러서 크게 보기</span>
+            </a>
+            <figcaption style="text-align:left">‘조선 라이더스, 효종갱 배달 시작!’<br />
+            관련 단원 6-1 기업의 합리적 선택<br />
+            어휘 통통에서 ‘독점’과 ‘과점’을 잡아요</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="num">2</div>
+        <div>
+          <h3>각 문단을 한 문장으로 요약</h3>
+          <p>핵심 단어를 찾아내는 훈련이 끝나면<br />
+          각 문단을 한 문장으로 요약하는 걸 배워요.</p>
+          <figure class="figure">
+            <a class="shot" href="assets/news_real_summary.jpg" data-zoom="1" data-cap="‘티라노사우루스, 스코티를 만나다’ — 확인해 볼까요? 질문과 ‘문단별 내용 정리’ 1~5문단 칸">
+              <img src="assets/news_real_summary.jpg" width="1000" height="1216" loading="lazy" decoding="async"
+                   alt="티라노사우루스 스코티를 만나다 기사와 문단별 내용 정리 1문단부터 5문단까지의 칸이 보이는 실물 페이지" />
+              <span class="badge">눌러서 크게 보기</span>
+            </a>
+            <figcaption style="text-align:left">‘티라노사우루스, 스코티를 만나다’<br />
+            확인해 볼까요? 질문에 답하면서<br />
+            1문단부터 5문단까지 한 줄씩 정리해요</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="num">3</div>
+        <div>
+          <h3>짧은 글짓기로 내 생각 정리</h3>
+          <p>그리고 짧은 글짓기로<br />
+          자신의 생각까지 정리하는데요.<br />
+          읽은 걸 자기 문장으로 옮기는 연습이에요.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="num">4</div>
+        <div>
+          <h3>찬반 입론서 — 논술의 기본</h3>
+          <p>논술의 기본인 찬반 입론서까지<br />
+          배울 수 있구요.<br />
+          주장·근거·반박·개요를 먼저 익히고<br />
+          찬성과 반대 입론서를 직접 채워요.</p>
+          <figure class="figure">
+            <a class="shot" href="assets/news_real_debate.jpg" data-zoom="1" data-cap="어휘 통통 — 주장·근거·반박·개요를 찾고, ‘찬성 / 반대’ 입론서 칸을 채워요">
+              <img src="assets/news_real_debate.jpg" width="1000" height="1216" loading="lazy" decoding="async"
+                   alt="어휘 통통에서 주장 근거 반박 개요를 찾고 찬성 반대 입론서를 쓰는 실물 페이지" />
+              <span class="badge">눌러서 크게 보기</span>
+            </a>
+            <figcaption style="text-align:left">주장·근거·반박·개요를 찾은 다음,<br />
+            찬성과 반대 입론서 칸을 채워요</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="num">5</div>
+        <div>
+          <h3>배경지식은 기본, 평론까지</h3>
+          <p>배경지식은 기본이고<br />
+          평론까지 쓸 수 있는 책.</p>
+          <figure class="figure">
+            <a class="shot" href="assets/news_real_review.jpg" data-zoom="1" data-cap="‘생각 쪽촉! 배경 지식을 넓혀라’ — ‘전쟁의 불씨가 된 아편 이야기’">
+              <img src="assets/news_real_review.jpg" width="1000" height="1216" loading="lazy" decoding="async"
+                   alt="전쟁의 불씨가 된 아편 이야기와 영국의 행동을 평가해 보라는 서술형 문제가 실린 실물 페이지" />
+              <span class="badge">눌러서 크게 보기</span>
+            </a>
+            <figcaption style="text-align:left">‘전쟁의 불씨가 된 아편 이야기’<br />
+            “아편으로 중국을 중독시켜서<br />
+            원하는 것을 얻고자 한 영국의 행동에 대해<br />
+            평가를 내려 보세요”</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout quote" style="margin-top:18px">
+      <div class="ttl">🏫 여기가 제일 컸어요</div>
+      <p>실제 학교 수행평가 형식과<br />
+      유사한 형태라서<br />
+      중고등 학습 대비까지 커버 돼요.</p>
+    </div>
+  </section>
+
+  <!-- 어휘·속담 -->
+  <section class="card">
+    <span class="ribbon">문해력</span>
+    <h2><span class="ico">📖</span><span>글쓰기만 있는 건 아니에요</span></h2>
+    <p>문해력을 위한 어휘와 속담 학습도<br />
+    같이 들어 있어요.</p>
+    <p>글이 읽히는데 단어에서 걸리는 아이,<br />
+    뜻을 몰라서 지문을 놓치는 아이한테는<br />
+    이 코너가 제일 오래 남아요.</p>
+
+    <figure class="figure">
+      <a class="shot" href="assets/news_real_vocab.jpg" data-zoom="1" data-cap="‘조선에서 온 정조의 편지’(관련 단원 4-2 사회 변화와 문화 다양성)와 어휘 통통 ‘중독’과 관련된 속담 알기">
+        <img src="assets/news_real_vocab.jpg" width="1000" height="1215" loading="lazy" decoding="async"
+             alt="조선에서 온 정조의 편지 기사와 중독 관련 속담 알기 어휘 코너가 실린 실물 페이지" />
+        <span class="badge">눌러서 크게 보기</span>
+      </a>
+      <figcaption style="text-align:left">‘조선에서 온 정조의 편지’ —<br />
+      조선 22대 왕 정조가 내린 금서를 풍자한 편지로<br />
+      문화 다양성을 배워요 (관련 단원 4-2)</figcaption>
+    </figure>
+
+    <h3 style="margin-top:18px">어휘 통통 — ‘중독’과 관련된 속담 알기</h3>
+    <p>과유불급 — 지나치면 모자람과 같다.<br />
+    중독되면 과도한 행동의 결과를<br />
+    헤아릴 수 없으니 조심하라는 말이에요.</p>
+    <p>작은 불씨가 큰불을 입니다 —<br />
+    작은 손해나 행동이 큰 문제로<br />
+    번질 수 있음을 경고하는 말이죠.</p>
+    <p>이렇게 단어 뜻을 확인하고,<br />
+    관계가 다른 단어를 골라 보고,<br />
+    ‘과유불급’이 들어가도록<br />
+    문장을 직접 만들어요.</p>
   </section>
 
   <!-- 세 권 구성 -->
@@ -482,8 +704,12 @@
       12월 3일(목) ~ 12월 9일(수) 오전 9시 마감<br />
       각 100부 한정이라 소진되면 조기 마감돼요.
     </div>
-    <p class="small">도서 할인은 30%가 최대라서<br />
-    제가 받아온 링크가 제일 싼 가격이에요.</p>
+    <div class="callout ok">
+      <div class="ttl">🧾 제가 받아온 조건</div>
+      <p>수수료는 거의 없애고,<br />
+      도서 할인은 최대치인 30%로 받아왔어요.<br />
+      그래서 제 링크가 제일 싼 가격입니다.</p>
+    </div>
   </section>
 
   <!-- FAQ -->
