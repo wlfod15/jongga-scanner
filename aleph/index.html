@@ -168,6 +168,45 @@
   .code button.copied{background:var(--mint)}
   .copy-note{margin:10px 0 0;font-size:12.5px;color:var(--muted);line-height:1.7;text-align:center}
 
+  /* ---------- 최상단 할인 강조 ---------- */
+  .deal{background:linear-gradient(168deg,#FFF9F0 0%,#FDEEE6 100%);border:1.5px solid #F2C6B2;
+        box-shadow:0 12px 28px rgba(228,87,46,.13);padding:20px 17px}
+  .deal-badge{display:inline-flex;align-items:center;gap:6px;background:var(--coral);color:#fff;
+        font-size:12.5px;font-weight:800;letter-spacing:-0.1px;line-height:1.6;padding:3px 11px;border-radius:999px;margin:0 0 10px}
+  .deal h2{margin:0 0 3px;font-size:20.5px;letter-spacing:-0.7px}
+  .deal .deal-sub{margin:0 0 11px;font-size:13px;line-height:1.6;color:#8A7462;font-weight:600;letter-spacing:-0.2px}
+  .plans{display:grid;gap:8px;margin:0 0 6px}
+  .pl{display:flex;align-items:center;gap:7px;background:#fff;border:1px solid #F1D6C6;
+      border-radius:13px;padding:8px 9px;box-shadow:0 2px 8px rgba(150,100,70,.05)}
+  .pl-n{flex:0 0 auto;display:flex;align-items:center;gap:5px}
+  .pl-n b{font-size:14.5px;font-weight:800;color:var(--ink);letter-spacing:-0.4px;white-space:nowrap}
+  .pl-off{flex:0 0 auto;font-size:11.5px;font-weight:800;color:#fff;background:var(--coral);
+      border-radius:6px;padding:1px 6px;line-height:1.55;white-space:nowrap}
+  .pl-p{margin-left:auto;font-size:15.5px;font-weight:800;color:var(--coral-d);white-space:nowrap;
+      font-variant-numeric:tabular-nums;letter-spacing:-0.5px}
+  .pl-b{flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;border:0;background:var(--grass);color:#fff;
+      font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:800;font-size:12px;letter-spacing:0.2px;
+      min-height:38px;padding:0 9px;border-radius:10px;cursor:pointer;white-space:nowrap}
+  .pl-b .cp{font-family:-apple-system,"Apple SD Gothic Neo",sans-serif;font-size:10.5px;font-weight:800;letter-spacing:-0.3px;color:#DFF3E7}
+  .pl-b:active{transform:translateY(1px)}
+  .pl-b.copied{background:var(--mint)}
+  .deal .copy-hint{margin:7px 0 0;font-size:12px;color:#8A7462;text-align:right;line-height:1.6}
+  .period{margin:10px 0 12px;background:#fff;border:1px dashed #E6BBA8;border-radius:13px;padding:9px 12px;line-height:1.65}
+  .period .p1{margin:0;font-size:14.5px;font-weight:800;color:#A6361C;letter-spacing:-0.3px}
+  .period .p2{margin:3px 0 0;font-size:12.5px;color:#8A7462;line-height:1.7;font-weight:600}
+  .deal h3{margin:0 0 8px;font-size:15.5px}
+  ol.steps{list-style:none;counter-reset:st;margin:0 0 12px;padding:0}
+  ol.steps li{counter-increment:st;position:relative;padding:0 0 10px 30px;font-size:15px;line-height:1.7}
+  ol.steps li:last-child{padding-bottom:0}
+  ol.steps li::before{content:counter(st);position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;
+      background:var(--coral);color:#fff;font-size:12px;font-weight:800;line-height:21px;text-align:center}
+  ol.steps li b{display:block;color:var(--ink);font-weight:800;letter-spacing:-0.3px;line-height:1.55}
+  ol.steps li span{display:block;font-size:13.5px;color:#7A6A5A;line-height:1.65}
+  .deal-note{margin:12px 0 0;font-size:12.5px;line-height:1.65;color:#7A5A47;background:#FFF6EC;
+      border:1px solid #F1DCC6;border-radius:11px;padding:8px 10px}
+  .deal-note strong{color:#8E2C13}
+  .deal .btn{margin-top:2px}
+
   /* ---------- FAQ ---------- */
   .faq-list{margin:0}
   details.fq{border-bottom:1px solid var(--line)}
@@ -220,6 +259,14 @@
   @media (max-width:360px){
     .feat{grid-template-columns:1fr}
     .code button{padding:0 12px}
+    .pl-off{font-size:10.5px;padding:1px 5px}
+    .pl-n b{font-size:13.5px}
+    .pl-p{font-size:14.5px}
+    .pl-b{font-size:11px;padding:0 7px}
+  }
+  @media (max-width:340px){
+    .pl-p{font-size:13.5px;letter-spacing:-0.6px}
+    .pl-b .cp{display:none}
   }
 </style>
 </head>
@@ -234,6 +281,45 @@
          alt="게임 속 AI 친구와 영어로 말해요 · 알레프 키즈 · 연간권 30% 할인 코드 ALEPH30 · 12월 31일까지 — 시작하러 가기" />
   </a>
   <div class="hero-hint">배너를 누르면 알레프 키즈 시작 페이지로 이동해요</div>
+
+  <!-- 최상단 할인 강조 -->
+  <section class="card deal" id="deal">
+    <span class="deal-badge">🎟️ 바빠맘 전용 할인 · 12월 31일(목)까지</span>
+    <h2><span class="ico">💸</span><span>세 이용권 모두 할인돼요</span></h2>
+    <p class="deal-sub">알레프 키즈 · 마인크래프트 속 AI 영어 회화</p>
+
+    <div class="plans">
+      <div class="pl">
+        <div class="pl-n"><b>연간권</b><span class="pl-off">30%</span></div>
+        <div class="pl-p">211,680원</div>
+        <button type="button" class="pl-b" data-code="ALEPH30" aria-label="할인 코드 ALEPH30 복사">ALEPH30<span class="cp">복사</span></button>
+      </div>
+      <div class="pl">
+        <div class="pl-n"><b>6개월권</b><span class="pl-off">20%</span></div>
+        <div class="pl-p">161,280원</div>
+        <button type="button" class="pl-b" data-code="ALEPH20" aria-label="할인 코드 ALEPH20 복사">ALEPH20<span class="cp">복사</span></button>
+      </div>
+      <div class="pl">
+        <div class="pl-n"><b>월간권</b><span class="pl-off">첫 달 15%</span></div>
+        <div class="pl-p">35,700원</div>
+        <button type="button" class="pl-b" data-code="ALEPH15" aria-label="할인 코드 ALEPH15 복사">ALEPH15<span class="cp">복사</span></button>
+      </div>
+    </div>
+    <p class="copy-hint">코드를 누르면 복사돼요</p>
+
+    <div class="period">
+      <p class="p1">⏳ 12월 31일(목)까지 · 첫 결제 한정</p>
+      <p class="p2">12월 1일부로 무료체험 종료 · 결제일부터 7일 이내 환불</p>
+    </div>
+
+    <h3>이 순서대로 하시면 돼요</h3>
+    <ol class="steps">
+      <li><b>아래 전용 링크로 먼저 접속</b><span>다른 경로로 들어가면 할인이 붙지 않아요.</span></li>
+      <li><b>이용권 고르고 결제 화면에서 코드 직접 입력</b><span>복사한 코드를 그대로 넣어 주세요.</span></li>
+    </ol>
+    <a class="btn" href="https://alephlab.ai/onboarding?utm_source=gonggu_busymama" target="_blank" rel="noopener">👉 바빠맘 전용 링크로 할인 적용하기 <span class="ar">→</span></a>
+    <p class="deal-note">참고 · <strong>마인크래프트 정식판</strong> 필수 (폰·태블릿 베드락 / PC 자바)</p>
+  </section>
 
   <!-- 인트로 -->
   <section class="card">
@@ -250,21 +336,8 @@
     영어로 말하는 초등 영어 구독이에요.</p>
 
     <p>아이가 집을 짓고 길을 찾는 동안<br />
-    애니가 영어로 말을 걸어요.<br />
-    아이는 영어로 대답하고요.</p>
-
-    <p>제안서에 적힌 조건과 화면을<br />
-    하나씩 확인해서,<br />
-    사기 전에 알아야 할 것만<br />
-    한 페이지에 정리했어요.</p>
-  </section>
-
-  <!-- 상단 CTA -->
-  <section class="card cta-card">
-    <a class="btn" href="https://alephlab.ai/onboarding?utm_source=gonggu_busymama" target="_blank" rel="noopener">👉 알레프 키즈 시작하기 <span class="ar">→</span></a>
-    <p class="btn-sub"><strong style="color:var(--ink)">연간권 30% · 6개월권 20% · 월간 첫 달 15%</strong><br />
-    할인 코드는 아래에 그대로 복사하시면 돼요.<br />
-    12월 31일까지, 처음 결제하시는 분만이에요.</p>
+    애니가 영어로 말을 걸고,<br />
+    아이는 영어로 대답해요.</p>
   </section>
 
   <!-- 대화 화면 -->
@@ -596,11 +669,11 @@
     return ok;
   }
   function flash(btn, text, cls) {
-    var old = btn.textContent;
-    btn.textContent = text;
+    var old = btn.innerHTML;
+    btn.innerHTML = text;
     btn.classList.add(cls);
     window.setTimeout(function () {
-      btn.textContent = old;
+      btn.innerHTML = old;
       btn.classList.remove(cls);
     }, 1600);
   }
