@@ -205,7 +205,25 @@
   .deal-note{margin:12px 0 0;font-size:12.5px;line-height:1.65;color:#7A5A47;background:#FFF6EC;
       border:1px solid #F1DCC6;border-radius:11px;padding:8px 10px}
   .deal-note strong{color:#8E2C13}
-  .deal .btn{margin-top:2px}
+  .deal .btn{margin-top:2px;font-size:16.5px;padding:0 13px;gap:6px;white-space:nowrap}
+
+  /* ---------- 핵심 5가지 ---------- */
+  .key5{background:linear-gradient(160deg,#FFF8EC 0%,#F1F8EF 100%);border:1.5px solid #D8E8D2}
+  .k5-head{display:flex;align-items:flex-start;gap:8px;margin:0 0 13px}
+  .k5-e{font-size:21px;line-height:1.3;flex:0 0 auto}
+  .k5-t{flex:1 1 auto;min-width:0;margin:0;text-align:left;line-height:1.45}
+  .k5-t b{display:block;font-size:17px;color:var(--ink);font-weight:800;letter-spacing:-0.6px;line-height:1.45}
+  .k5-s{display:block;font-size:12.5px;color:#5C6B58;font-weight:700;margin-top:3px;letter-spacing:-0.2px}
+  ul.k5{list-style:none;margin:0;padding:0}
+  ul.k5 li{position:relative;padding:0 0 11px 25px;font-size:15px;line-height:1.6;text-align:left}
+  ul.k5 li:last-child{padding-bottom:0}
+  ul.k5 li::before{content:"✔\00a0";position:absolute;left:0;top:0;color:var(--grass);font-weight:900;font-size:14px;line-height:1.7}
+  ul.k5 li b{display:block;color:var(--ink);font-weight:800;letter-spacing:-0.35px;line-height:1.5}
+  ul.k5 li i{display:block;font-style:normal;font-size:13px;color:#6B6357;line-height:1.6}
+  .k5-note{margin:13px 0 0;font-size:12.5px;line-height:1.6;color:#7A5A47;background:#FFF6EC;border:1px solid #F1DCC6;border-radius:10px;padding:8px 10px;text-align:left}
+  .trust-line{margin:13px 0 0;padding:11px 13px;background:#F7F4EC;border:1px solid #EFE7D9;border-radius:12px;
+      font-size:13.5px;line-height:1.7;color:#5F574C;text-align:center}
+  .trust-line strong{color:var(--ink)}
 
   /* ---------- FAQ ---------- */
   .faq-list{margin:0}
@@ -258,6 +276,7 @@
   }
   @media (max-width:360px){
     .feat{grid-template-columns:1fr}
+    .deal .btn{font-size:15px;padding:0 10px;letter-spacing:-0.5px}
     .code button{padding:0 12px}
     .pl-off{font-size:10.5px;padding:1px 5px}
     .pl-n b{font-size:13.5px}
@@ -305,8 +324,6 @@
         <button type="button" class="pl-b" data-code="ALEPH15" aria-label="할인 코드 ALEPH15 복사">ALEPH15<span class="cp">복사</span></button>
       </div>
     </div>
-    <p class="copy-hint">코드를 누르면 복사돼요</p>
-
     <div class="period">
       <p class="p1">⏳ 12월 31일(목)까지 · 첫 결제 한정</p>
       <p class="p2">12월 1일부로 무료체험 종료 · 결제일부터 7일 이내 환불</p>
@@ -314,11 +331,30 @@
 
     <h3>이 순서대로 하시면 돼요</h3>
     <ol class="steps">
-      <li><b>아래 전용 링크로 먼저 접속</b><span>다른 경로로 들어가면 할인이 붙지 않아요.</span></li>
-      <li><b>이용권 고르고 결제 화면에서 코드 직접 입력</b><span>복사한 코드를 그대로 넣어 주세요.</span></li>
+      <li><b>위에서 원하는 이용권 할인코드 먼저 복사</b><span>코드 버튼을 누르면 바로 복사돼요.</span></li>
+      <li><b>아래 전용 링크 접속 후 결제 화면에서 코드 붙여넣기</b><span>다른 경로로 들어가면 할인이 붙지 않아요.</span></li>
     </ol>
-    <a class="btn" href="https://alephlab.ai/onboarding?utm_source=gonggu_busymama" target="_blank" rel="noopener">👉 바빠맘 전용 링크로 할인 적용하기 <span class="ar">→</span></a>
+    <a class="btn" href="https://alephlab.ai/onboarding?utm_source=gonggu_busymama" target="_blank" rel="noopener">👉 전용 링크로 할인 적용하기 <span class="ar">→</span></a>
     <p class="deal-note">참고 · <strong>마인크래프트 정식판</strong> 필수 (폰·태블릿 베드락 / PC 자바)</p>
+  </section>
+
+  <!-- 핵심 5가지 요약 -->
+  <section class="card key5" id="key">
+    <div class="k5-head">
+      <span class="k5-e">🎮</span>
+      <p class="k5-t">
+        <b>알레프 키즈, 딱 이 5가지가 핵심이에요</b>
+        <span class="k5-s">마크를 좋아하는 아이가 영어로 말하게 되는 이유</span>
+      </p>
+    </div>
+    <ul class="k5">
+      <li><b>AI 원어민 친구 '애니'와 영어로 대화</b><i>집을 짓고 길을 찾는 내내 영어로 말해요</i></li>
+      <li><b>아이와 애니만 있는 1:1 전용 서버</b><i>모르는 사람도, 채팅 걱정도 없어요</i></li>
+      <li><b>영어 자막 · 한국어 번역 · 답변 2가지</b><i>영어가 막혀도 대화가 이어져요</i></li>
+      <li><b>부모님 앱에서 아이 대화 확인</b><i>말한 양 · 단어 수준 · 실제 대화까지</i></li>
+      <li><b>예약 없이 24시간, 횟수 제한 없이 무제한</b><i>하고 싶을 때 들어가면 돼요</i></li>
+    </ul>
+    <p class="k5-note">※ 마인크래프트 정식판은 별도 구매가 필요해요.</p>
   </section>
 
   <!-- 인트로 -->
@@ -390,13 +426,15 @@
   <section class="card">
     <h2><span class="ico">✨</span><span>한 번에 보는 특징</span></h2>
     <div class="feat">
-      <div class="f"><span class="e">🎮</span><b>마크 속 영어 대화</b><span class="d">집 짓기·길 찾기 하면서 영어로 말해요</span></div>
-      <div class="f"><span class="e">🧑‍🚀</span><b>애니와 1:1</b><span class="d">아이와 애니만 있는 서버예요</span></div>
-      <div class="f"><span class="e">💬</span><b>자막 · 번역 · 힌트</b><span class="d">영어 자막, 한국어 번역, 답변 힌트 2가지</span></div>
-      <div class="f"><span class="e">🗣️</span><b>단어 발음 연습</b><span class="d">수업 전 4분, 오늘의 단어를 소리 내어</span></div>
-      <div class="f"><span class="e">📊</span><b>부모 리포트</b><span class="d">말한 양과 단어 수준, 실제 대화를 확인</span></div>
-      <div class="f"><span class="e">⏰</span><b>무제한 · 24시간</b><span class="d">예약 없이 언제든, 횟수 제한 없이</span></div>
+      <div class="f"><span class="e">🎮</span><b>마크 속 영어 대화</b><span class="d">집 짓기·길 찾기 하면서 <strong>영어로</strong> 말해요</span></div>
+      <div class="f"><span class="e">🧑‍🚀</span><b>애니와 1:1</b><span class="d">아이와 애니만 있는 <strong>전용 서버</strong>예요</span></div>
+      <div class="f"><span class="e">💬</span><b>자막 · 번역 · 힌트</b><span class="d"><strong>영어 자막 · 한국어 번역 · 답변 2가지</strong></span></div>
+      <div class="f"><span class="e">🗣️</span><b>단어 발음 연습</b><span class="d">수업 전 4분, <strong>오늘의 단어</strong>를 소리 내어</span></div>
+      <div class="f"><span class="e">📊</span><b>부모 리포트</b><span class="d"><strong>말한 양 · 단어 수준 · 실제 대화</strong>를 확인</span></div>
+      <div class="f"><span class="e">⏰</span><b>무제한 · 24시간</b><span class="d"><strong>예약 없이 24시간</strong>, 횟수 제한 없이</span></div>
     </div>
+    <p class="trust-line">최근 4주 동안 아이들이 말한 단어가 <strong>63만 개</strong>가 넘었어요.<br />
+    <span class="muted">서울대 · KAIST 출신 팀이 만든 서비스예요.</span></p>
   </section>
 
   <!-- 필수 안내 -->
@@ -420,9 +458,9 @@
     </div>
 
     <div class="callout link" style="margin-top:12px">
-      <div class="ttl">3️⃣ 반드시 전용 링크로 들어가 주세요</div>
-      <p>아래 버튼으로 들어간 뒤<br />
-      결제 화면에서 <strong>할인 코드를 입력</strong>해 주세요.<br />
+      <div class="ttl">3️⃣ 코드 복사 → 전용 링크 → 결제 화면 붙여넣기</div>
+      <p>먼저 위에서 쓸 <strong>할인 코드를 복사</strong>해 두고,<br />
+      아래 버튼으로 들어가 <strong>결제 화면에 붙여넣기</strong> 해 주세요.<br />
       다른 길로 들어가면 할인이 붙지 않아요.</p>
     </div>
 
@@ -486,7 +524,7 @@
         <button type="button" data-code="ALEPH15" aria-label="할인 코드 ALEPH15 복사">복사</button>
       </div>
     </div>
-    <p class="copy-note">전용 링크로 접속 → 결제 화면에서 코드 입력<br />
+    <p class="copy-note">코드 복사 → 전용 링크 접속 → 결제 화면에 붙여넣기<br />
     순서만 지키면 할인가로 결제돼요.</p>
 
     <a class="btn" style="margin-top:14px" href="https://alephlab.ai/onboarding?utm_source=gonggu_busymama" target="_blank" rel="noopener">👉 전용 링크로 시작하기 <span class="ar">→</span></a>
@@ -559,6 +597,7 @@
         <div class="a">
           <p>수업이 끝나면 부모님 앱으로 <strong>리포트</strong>가 와요.</p>
           <p>얼마나 말했는지, 어떤 단어를 썼는지,<br />실제 대화가 어땠는지를 볼 수 있어요.</p>
+          <p>성장 리포트는 아이가 영어로 <strong>50단어 이상</strong> 말한 수업에서<br />자동으로 만들어져요.</p>
         </div>
       </details>
       <details class="fq">
