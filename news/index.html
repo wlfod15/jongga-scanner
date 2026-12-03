@@ -37,21 +37,21 @@
   .wrap{max-width:600px;margin:0 auto;padding:0 14px}
 
   /* ── 신문 머리 ── */
-  .mast{padding:20px 4px 0}
+  .mast{padding:14px 4px 0}
   .mast-k{font-size:12px;font-weight:800;color:var(--red);letter-spacing:.6px}
   .mast-t{
-    margin:6px 0 8px; font-size:24px; line-height:1.4; font-weight:800; color:var(--ink); letter-spacing:-0.9px;
+    margin:6px 0 8px; font-size:23px; line-height:1.4; font-weight:800; color:var(--ink); letter-spacing:-0.9px;
     font-family:"Noto Serif KR","Nanum Myeongjo","Batang",-apple-system,"Apple SD Gothic Neo",sans-serif;
   }
   .mast-t em{font-style:normal;color:var(--navy)}
   .mast-d{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;color:var(--muted);font-weight:600;padding-bottom:9px}
   .rule{border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);height:4px;margin:0 0 4px}
 
-  .hero{display:block;position:relative;border-radius:18px;overflow:hidden;box-shadow:0 10px 26px rgba(60,50,32,.14);line-height:0;border:1px solid var(--line2);margin-top:12px}
+  .hero{display:block;position:relative;border-radius:18px;overflow:hidden;box-shadow:0 10px 26px rgba(60,50,32,.14);line-height:0;border:1px solid var(--line2);margin-top:10px}
   .hero img{display:block;width:100%;height:auto}
   .hero::after{content:"";position:absolute;inset:0;border-radius:18px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5);pointer-events:none}
   .hero:active{transform:scale(.994)}
-  .hero-hint{margin:8px 2px 0;font-size:12.5px;color:var(--muted);text-align:center;font-weight:600}
+  .hero-hint{margin:6px 2px 0;font-size:12.5px;color:var(--muted);text-align:center;font-weight:600}
 
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 19px;margin:14px 0}
   .card > *:first-child{margin-top:0}
@@ -214,19 +214,19 @@
     box-shadow:0 6px 14px rgba(200,52,43,.24)}
 
   /* 첫 화면 훅 */
-  .hook{background:linear-gradient(158deg,#243F66 0%,#16283F 100%);border:1px solid #16283F;color:#D8E1EC}
+  .hook{background:linear-gradient(158deg,#243F66 0%,#16283F 100%);border:1px solid #16283F;color:#D8E1EC;padding:18px 16px}
   .hook .k{display:inline-block;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);color:#FFE1B0;
       border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800;line-height:1.7;margin-bottom:12px;letter-spacing:-.2px}
-  .hook .big{margin:0 0 13px;font-size:19.5px;line-height:1.6;font-weight:800;color:#fff;letter-spacing:-.7px;
+  .hook .big{margin:0 0 10px;font-size:18.5px;line-height:1.6;font-weight:800;color:#fff;letter-spacing:-.7px;
       font-family:"Noto Serif KR","Nanum Myeongjo","Batang",-apple-system,"Apple SD Gothic Neo",sans-serif}
   .hook .big em{font-style:normal;color:#FFCF7D}
-  .hook p{font-size:15.5px;line-height:1.8;color:#CFD9E4;margin:0 0 .8em}
+  .hook p{font-size:15.5px;line-height:1.72;color:#CFD9E4;margin:0 0 .65em}
   .hook p:last-child{margin-bottom:0}
   .hook b{color:#fff;font-weight:800}
   .hook .arrow{color:#FFCF7D;font-weight:900}
 
   /* 첫 구매 박스 */
-  .buybox{padding:20px 18px}
+  .buybox{padding:18px 17px}
   .buybox .price-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
   .buybox .was{font-size:14px;font-weight:700;color:var(--muted);text-decoration:line-through}
   .buybox .now{font-size:27px;font-weight:900;color:var(--red-d);letter-spacing:-1.2px;line-height:1.15}
