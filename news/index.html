@@ -186,6 +186,13 @@
   details.fq .a p{font-size:15px;line-height:1.9;margin:0 0 .8em}
   details.fq .a p:last-child{margin-bottom:0}
 
+  /* 많이 받는 질문 (상단 3개) */
+  .faq-lead{display:flex;align-items:center;gap:6px;margin:2px 0 9px;font-size:13px;font-weight:800;color:var(--red-d);letter-spacing:-0.2px;line-height:1.6}
+  details.fq.hot{background:linear-gradient(180deg,#FFFDF7,#FCF8ED);border:1px solid #EFE1B8;border-radius:14px;padding:0 13px;margin:0 0 9px}
+  details.fq.hot > summary{padding:14px 0}
+  details.fq.hot .a{padding:0 0 15px 22px}
+  details.fq.hot .a p{font-size:14.8px;line-height:1.88}
+
   .foot{margin:22px 0 0;padding:0 6px;text-align:center;font-size:13px;line-height:1.95;color:var(--muted)}
   .foot p{font-size:15px;color:var(--ink2);line-height:1.95}
   .foot .sig{margin-top:14px;font-size:12.5px;color:#9A9488}
@@ -817,6 +824,35 @@
   <section class="card">
     <h2><span class="ico">💬</span><span>자주 받는 질문</span></h2>
     <div class="faq-list">
+      <p class="faq-lead">🔥 댓글·DM에서 제일 많이 받은 질문</p>
+      <details class="fq hot" open>
+        <summary><span class="mark">Q.</span><span>몇 학년부터 시작하면 좋을까요?</span><span class="chev">▼</span></summary>
+        <div class="a">
+          <p>3학년 교과부터 연계돼 있어서<br />
+          <strong>초등학교 2학년 2학기쯤</strong>부터<br />
+          시작하시면 좋아요!</p>
+        </div>
+      </details>
+      <details class="fq hot">
+        <summary><span class="mark">Q.</span><span>예시 답지도 들어 있나요?</span><span class="chev">▼</span></summary>
+        <div class="a">
+          <p>네!<br />
+          <strong>각 단계별 예시 답지가 모두 들어 있어요.</strong><br />
+          엄마가 따로 정답을 고민하지 않으셔도 됩니다.</p>
+        </div>
+      </details>
+      <details class="fq hot">
+        <summary><span class="mark">Q.</span><span>집에서 어떻게 지도하면 좋을까요?</span><span class="chev">▼</span></summary>
+        <div class="a">
+          <p>처음부터 아이 혼자<br />
+          요약하기는 힘들어요.<br />
+          처음에는 <strong>예시 문장을 보고<br />
+          필사로 따라 쓰는 것부터</strong><br />
+          시작해 보시는 걸 추천해요!</p>
+          <p>익숙해지면 자연스럽게<br />
+          스스로 요약하고 쓰게 됩니다.</p>
+        </div>
+      </details>
       <details class="fq">
         <summary><span class="mark">Q.</span><span>글쓰기 싫어하는 아이도 괜찮을까요?</span><span class="chev">▼</span></summary>
         <div class="a">
