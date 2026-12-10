@@ -103,7 +103,7 @@
 
   /* ---------- figure ---------- */
   .figure{margin:14px 0 6px}
-  .figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff}
+  .figure img,.figure video{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff}
   .figure figcaption{margin:9px 2px 0;font-size:12.5px;line-height:1.7;color:var(--muted);text-align:center}
   .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 4px}
   .grid2 .figure{margin:0}
@@ -248,7 +248,14 @@
     <p>부피가 크고 사용법이 번거로우면<br />필요해도 손이 잘 안 가요.</p>
     <p>저는 이미 실패를 두 번이나 겪어봐서<br />이번엔 딱 이 세 가지만 보고 다시 골랐어요.</p>
     <ul class="dots">
-      <li><b>자리를 안 차지할 것</b><br />책상 위에 늘 꺼내 둘 수 있는 슬림한 크기인지</li>
+      <li><b>자리를 안 차지할 것</b><br />책상 위에 늘 꺼내 둘 수 있는 슬림한 크기인지
+        <figure class="figure">
+          <video autoplay muted loop playsinline controls preload="metadata" poster="img/compact-poster.jpg" width="720" height="1280">
+            <source src="img/compact.mp4" type="video/mp4" />
+          </video>
+          <figcaption>이렇게 슬림해서 책상 틈에도 쏙 들어가요.</figcaption>
+        </figure>
+      </li>
       <li><b>밀 때 흔들리지 않고 고정이 잘 될 것</b><br />종이가 밀리지 않고 구멍이 같은 위치에 똑바로 뚫리는지</li>
       <li><b>반영구적으로 계속 다시 쓸 수 있을 것</b><br />바인더링과 표지 모두 반영구적으로 재사용할 수 있고, 시중 30공 바인더와도 호환되는지</li>
     </ul>
