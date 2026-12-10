@@ -38,11 +38,12 @@
   .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--green);display:block}
   .eyebrow .dot-amber{background:var(--amber)}
 
-  .hero-img{display:block;position:relative;border-radius:22px;overflow:hidden;line-height:0;
-       box-shadow:0 10px 26px rgba(16,70,50,.14);border:1px solid rgba(14,124,90,.10)}
-  .hero-img img{display:block;width:100%;height:auto}
-  h1{font-size:26px;line-height:1.45;font-weight:800;color:var(--ink);letter-spacing:-1px;margin:20px 2px 10px}
-  h1 .soft{display:block;font-size:16px;font-weight:700;color:var(--muted);letter-spacing:-0.4px;margin-top:9px;line-height:1.7}
+  .hero-img{display:block;position:relative;border-radius:18px;overflow:hidden;line-height:0;
+       box-shadow:0 8px 20px rgba(16,70,50,.12);border:1px solid rgba(14,124,90,.10)}
+  .hero-img img{display:block;width:100%;height:155px;object-fit:cover;object-position:center 48%}
+  .hero-hint{margin:6px 2px 0;font-size:12px;color:var(--muted);text-align:center;font-weight:600}
+  h1{font-size:24px;line-height:1.4;font-weight:800;color:var(--ink);letter-spacing:-1px;margin:14px 2px 8px}
+  h1 .soft{display:block;font-size:15px;font-weight:700;color:var(--muted);letter-spacing:-0.4px;margin-top:6px;line-height:1.6}
 
   /* ---------- cards ---------- */
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 19px;margin:14px 0}
@@ -57,15 +58,19 @@
   .muted{color:var(--muted)}
 
   /* ---------- price block ---------- */
-  .deal{background:linear-gradient(165deg,#FFFFFF,#F3FAF6);border:1px solid var(--green-line)}
-  .deal .period{display:inline-flex;align-items:center;gap:6px;background:var(--green-soft);border:1px solid var(--green-line);
-       color:var(--green-d);font-size:13px;font-weight:800;border-radius:999px;padding:6px 13px;margin:0 0 14px}
-  .deal .name{font-size:16.5px;font-weight:800;color:var(--ink);letter-spacing:-0.4px;margin:0 0 10px;line-height:1.6}
-  .price-line{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin:0 0 4px}
-  .price-line .now{font-size:27px;font-weight:800;color:var(--green-d);letter-spacing:-1px}
-  .price-line .was{font-size:15px;color:var(--muted);text-decoration:line-through}
-  .price-line .off{font-size:13px;font-weight:800;color:#C2410C;background:#FFF1E8;border:1px solid #F7D9C4;border-radius:999px;padding:2px 9px}
-  .deal .meta{margin:10px 0 0;font-size:14.5px;color:var(--muted);line-height:1.8}
+  .deal{background:linear-gradient(165deg,#FFFFFF,#F3FAF6);border:1px solid var(--green-line);padding:15px 16px;margin:10px 0}
+  .deal .top-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 6px}
+  .deal .period{display:inline-flex;align-items:center;gap:5px;background:var(--green-soft);border:1px solid var(--green-line);
+       color:var(--green-d);font-size:12px;font-weight:800;border-radius:999px;padding:3px 10px;margin:0}
+  .deal .name{font-size:15px;font-weight:800;color:var(--ink);letter-spacing:-0.4px;margin:0;line-height:1.4}
+  .price-line{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:2px 0 4px}
+  .price-line .now{font-size:23px;font-weight:800;color:var(--green-d);letter-spacing:-0.8px}
+  .price-line .was{font-size:14px;color:var(--muted);text-decoration:line-through}
+  .price-line .off{font-size:12px;font-weight:800;color:#C2410C;background:#FFF1E8;border:1px solid #F7D9C4;border-radius:999px;padding:1px 8px}
+  .deal .meta{margin:4px 0 0;font-size:13px;color:var(--muted);line-height:1.6}
+  .deal .btn-wrap{margin:10px 0 0}
+  .deal .btn{min-height:48px;font-size:15.5px;border-radius:13px}
+  .deal .btn-sub{margin:7px 0 0;font-size:12.5px}
 
   /* ---------- buttons ---------- */
   .btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:58px;padding:0 18px;
@@ -178,6 +183,7 @@
   <a class="hero-img" href="https://mkt.shopping.naver.com/link/69b108d39b7f880ecd682812" target="_blank" rel="noopener">
     <img src="img/hero.jpg" width="900" height="900" alt="펀칭슬라이드 제본기와 타공한 종이" />
   </a>
+  <div class="hero-hint">배너를 누르면 구매 페이지로 바로 이동해요</div>
 
   <h1>
     애들 학습지, 저만 짜증나요?
@@ -185,18 +191,19 @@
   </h1>
 
   <div class="card deal">
-    <span class="period">⏳ 12/11(금) ~ 12/14(월) 4일만</span>
-    <p class="name">펀칭슬라이드 제본기<br />30공 셀프제본 타공기</p>
+    <div class="top-row">
+      <p class="name">펀칭슬라이드 제본기 · 30공</p>
+      <span class="period">⏳ 12/11(금)~14(월) 4일만</span>
+    </div>
     <div class="price-line">
       <span class="now">48,900원</span>
       <span class="was">79,000원</span>
       <span class="off">38% 할인</span>
     </div>
-    <p class="meta">전 옵션 무료배송 · 옵션에 따라 최대 77,900원까지</p>
+    <p class="meta">전 옵션 무료배송 · 옵션별 최대 77,900원 (제주·도서 3,500원)</p>
     <div class="btn-wrap">
       <a class="btn" href="https://mkt.shopping.naver.com/link/69b108d39b7f880ecd682812" target="_blank" rel="noopener">공구가로 구매하기 <span class="ar">→</span></a>
     </div>
-    <p class="btn-sub">아래에서 옵션 4종을 먼저 비교해 보세요.<br />제주·도서지역은 3,500원이 추가돼요.</p>
   </div>
 
   <div class="card">
@@ -308,6 +315,17 @@
   </div>
 
   <div class="card">
+    <h2>공구 안내</h2>
+    <div class="info">
+      <div><span class="k">기간</span><span class="v"><strong>12/11(금) ~ 12/14(월)</strong><br />딱 4일만 이 가격이에요</span></div>
+      <div><span class="k">가격</span><span class="v">48,900원부터 (정가 79,000원)</span></div>
+      <div><span class="k">배송</span><span class="v">전 옵션 무료배송<br />13시 이전 결제 시 당일 출발</span></div>
+      <div><span class="k">구매</span><span class="v">네이버 스마트스토어<br />메타블록스 공식 스토어</span></div>
+      <div><span class="k">교환</span><span class="v">판매처 기준에 따라 처리돼요</span></div>
+    </div>
+  </div>
+
+  <div class="card">
     <h2>구성 상세 안내</h2>
     <p>본품만 사면 구멍만 뚫리니까, 바로 책처럼 묶으시려면<br /><strong>링이랑 표지가 같이 있는 구성</strong>으로 고르시는 게 좋아요.</p>
     <figure class="figure">
@@ -356,17 +374,6 @@
       <a class="btn" href="https://mkt.shopping.naver.com/link/69b108d39b7f880ecd682812" target="_blank" rel="noopener">옵션 고르고 구매하기 <span class="ar">→</span></a>
     </div>
     <p class="btn-sub">결제 전에 옵션에서 구성 한 번 더 확인해 주세요.</p>
-  </div>
-
-  <div class="card">
-    <h2>공구 안내</h2>
-    <div class="info">
-      <div><span class="k">기간</span><span class="v"><strong>12/11(금) ~ 12/14(월)</strong><br />딱 4일만 이 가격이에요</span></div>
-      <div><span class="k">가격</span><span class="v">48,900원부터 (정가 79,000원)</span></div>
-      <div><span class="k">배송</span><span class="v">전 옵션 무료배송<br />13시 이전 결제 시 당일 출발</span></div>
-      <div><span class="k">구매</span><span class="v">네이버 스마트스토어<br />메타블록스 공식 스토어</span></div>
-      <div><span class="k">교환</span><span class="v">판매처 기준에 따라 처리돼요</span></div>
-    </div>
   </div>
 
   <div class="card final">
