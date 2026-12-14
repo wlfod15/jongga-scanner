@@ -60,9 +60,18 @@
     color:#fff;font-size:14.5px;font-weight:900;letter-spacing:-0.4px;white-space:nowrap;
     box-shadow:0 7px 16px rgba(180,60,15,.30);
   }
-  .hero-img{display:block;border-radius:16px;overflow:hidden;line-height:0;background:#fff;
+  .hero-img{position:relative;display:block;border-radius:16px;overflow:hidden;line-height:0;background:#fff;
     box-shadow:0 8px 20px rgba(140,90,45,.13);border:1px solid #EFE4D6}
   .hero-img img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#fff}
+  /* 책 사진 위에 얹히는 문구 (반투명 화이트 필) */
+  .hero-cap{position:absolute;top:11px;left:50%;transform:translateX(-50%);z-index:2;
+    max-width:calc(100% - 20px);padding:7px 13px;border-radius:999px;
+    background:rgba(255,255,255,.92);
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+    border:1px solid rgba(193,53,14,.20);
+    box-shadow:0 4px 12px rgba(70,40,10,.18);
+    color:#B32F0B;font-size:15px;font-weight:900;letter-spacing:-0.55px;line-height:1.25;
+    text-align:center;white-space:nowrap;word-break:keep-all}
   .hero-hint{margin:6px 2px 12px;font-size:11.5px;color:var(--muted);text-align:center;font-weight:700}
 
   /* ---------- header ---------- */
@@ -218,6 +227,7 @@
     .deal-btn{min-height:42px;padding:0 11px;font-size:13px;border-radius:12px;gap:3px}
     .dealbar{font-size:11px;gap:5px}
     .hero-img img{aspect-ratio:3/2}
+    .hero-cap{top:9px;font-size:14px;padding:6px 11px;letter-spacing:-0.6px}
     .card-name{font-size:12.5px}
   }
 </style>
@@ -241,6 +251,7 @@
 
   <a class="hero-img" href="https://mkt.shopping.naver.com/link/6aec57d6ea1f7f2ad9085132" target="_blank" rel="noopener noreferrer" aria-label="다빈치 테마 위인전 60권 세트 상품 사진 · 구매 페이지로 이동">
     <img src="davinci-cover.jpg" width="700" height="700" alt="나우에듀 다빈치 테마 위인전 60권 세트" loading="eager" decoding="async" />
+    <span class="hero-cap">세상에서 가장 얇고 쉬운 초등 위인전</span>
   </a>
   <div class="hero-hint">배너를 누르면 구매 페이지로 바로 이동해요</div>
 
