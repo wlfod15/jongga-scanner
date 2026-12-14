@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#FAF6EF" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<title>초등 위인전 유튜브 모음 · 바빠맘</title>
+<meta name="description" content="한글씽씽·몽이키즈·키즈노미·설쌤TV·지니스쿨의 초등 위인전 영상 113편을 한 화면에 모았어요. 아이가 본 영상은 '봤어요'로 체크할 수 있어요." />
+<meta property="og:title" content="초등 위인전 유튜브 모음 · 바빠맘" />
+<meta property="og:description" content="위인전 영상 113편을 채널·나라별로 모아봤어요." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23FAF6EF'/%3E%3Ctext x='50' y='72' font-size='54' text-anchor='middle'%3E%F0%9F%93%9A%3C/text%3E%3C/svg%3E" />
+<style>
+  :root{
+    --bg:#FAF6EF; --card:#FFFFFF;
+    --ink:#201D18; --ink2:#3B3630; --muted:#6E6A63;
+    --line:#EAE2D5; --line2:#E0D6C4;
+    --accent:#B4802A; --accent-d:#8A5F18; --accent-soft:#FFF4DA; --accent-line:#EFDDB1;
+    --green:#12B886; --green-soft:#E7F8F1; --green-line:#BDEBDC;
+    --korea:#D9534F; --world:#3D7BC8; --biz:#0E9C74; --coll:#8158C7;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
+    background:var(--bg); color:var(--ink);
+    padding-bottom:calc(34px + env(safe-area-inset-bottom));
+    -webkit-font-smoothing:antialiased; letter-spacing:-0.2px;
+  }
+  body.locked{overflow:hidden}
+  .container{max-width:520px;margin:0 auto;padding:10px 16px 0}
+
+  /* ---------- top slim buy bar ---------- */
+  .deal{
+    display:flex;align-items:center;gap:10px;
+    background:linear-gradient(135deg,#FFFBEF,#FFF1D5);
+    border:1px solid var(--accent-line);border-radius:15px;
+    padding:9px 10px 9px 12px;margin:0 0 12px;
+    box-shadow:0 2px 9px rgba(180,128,42,.12);
+    text-decoration:none;color:var(--ink);
+  }
+  .deal:active{transform:scale(.99)}
+  .deal-left{min-width:0;flex:1}
+  .deal-name{font-size:13px;font-weight:900;letter-spacing:-0.4px;line-height:1.3;margin:0 0 2px;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .deal-meta{margin:0;font-size:11px;font-weight:700;color:#8A7448;line-height:1.4;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .deal-meta .price{color:var(--accent-d);font-weight:900;font-size:12px}
+  .deal-cta{
+    flex:0 0 auto;font-size:11.5px;font-weight:900;color:#fff;white-space:nowrap;
+    background:#1E1D1B;border-radius:999px;padding:8px 12px;line-height:1.1;
+    box-shadow:0 3px 8px rgba(30,29,27,.2);
+  }
+
+  /* ---------- header ---------- */
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:11px}
+  .brand{display:flex;align-items:center;gap:10px;min-width:0}
+  .app-icon{
+    width:42px;height:42px;border-radius:13px;flex:0 0 auto;
+    background:linear-gradient(135deg,#F6D37E,#E0A93B);
+    font-size:21px;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 4px 10px rgba(224,169,59,.32);
+  }
+  .brand-title{font-size:17.5px;font-weight:900;line-height:1.15;letter-spacing:-0.6px}
+  .brand-sub{font-size:11.5px;color:var(--muted);margin-top:3px;font-weight:700}
+
+  /* ---------- search ---------- */
+  .searchbar{position:relative;margin-bottom:10px}
+  .searchbar .ico{position:absolute;left:13px;top:50%;transform:translateY(-50%);font-size:13px;opacity:.55}
+  .search-input{
+    width:100%;padding:11px 14px 11px 34px;border-radius:14px;
+    border:1.5px solid var(--line);background:#fff;font-size:14px;outline:none;
+    font-family:inherit;color:var(--ink);
+  }
+  .search-input::placeholder{color:#ADA396}
+  .search-input:focus{border-color:#C9A662}
+
+  /* ---------- tabs / chips ---------- */
+  .tabbar,.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+  .tabbar::-webkit-scrollbar,.chips::-webkit-scrollbar{display:none}
+  .tabbar{margin:0 -16px 8px;padding:0 16px 2px}
+  .chips{margin:0 -16px 10px;padding:0 16px 2px}
+  .tab{
+    flex:0 0 auto;border:1px solid var(--line2);background:#fff;border-radius:999px;
+    padding:9px 13px;font-size:12.5px;font-weight:900;color:var(--ink2);cursor:pointer;
+    white-space:nowrap;font-family:inherit;
+  }
+  .tab.active{background:#201D18;color:#fff;border-color:#201D18}
+  .chip{
+    flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:6px 10px;font-size:11.5px;font-weight:800;color:var(--muted);cursor:pointer;
+    white-space:nowrap;font-family:inherit;
+  }
+  .chip.active{background:var(--accent-soft);border-color:var(--accent-line);color:var(--accent-d)}
+
+  /* ---------- progress ---------- */
+  .progress-wrap{margin:2px 0 12px}
+  .progress-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;gap:8px}
+  .progress-label{font-size:11.5px;font-weight:800;color:var(--muted)}
+  .progress-num{font-size:11.5px;font-weight:900;color:var(--ink);font-variant-numeric:tabular-nums}
+  .progress-bar{height:7px;border-radius:999px;background:#EDE4D4;overflow:hidden}
+  .progress-fill{height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,#E7C26C,#12B886);transition:width .3s ease}
+
+  /* ---------- section head ---------- */
+  .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;margin:2px 0 11px}
+  .section-title{font-size:15.5px;font-weight:900;letter-spacing:-0.5px}
+  .section-desc{font-size:11px;color:var(--muted);margin-top:3px;font-weight:700}
+  .head-actions{display:flex;gap:6px;flex:0 0 auto}
+  .btn-s{font-family:inherit;border-radius:11px;padding:8px 10px;font-size:11.5px;font-weight:900;cursor:pointer;white-space:nowrap}
+  .btn-shuffle{border:1px solid var(--line);background:#fff;color:var(--ink2)}
+  .btn-s:disabled{opacity:.4}
+  .btn-first{border:none;background:var(--accent-soft);color:var(--accent-d);border:1px solid var(--accent-line)}
+
+  /* ---------- cards ---------- */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+    cursor:pointer;display:flex;flex-direction:column;box-shadow:0 2px 8px rgba(0,0,0,.035);
+    transition:transform .12s ease;
+  }
+  .card:active{transform:scale(.975)}
+  .cover{position:relative;aspect-ratio:16/9;background:#EFE7D8;overflow:hidden}
+  .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;
+    transition:opacity .2s ease}
+  .cover img.hide{opacity:0}
+  .cover-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.42) 0%,rgba(0,0,0,.06) 38%,rgba(0,0,0,0) 60%,rgba(0,0,0,.16) 100%)}
+  .badges{position:absolute;top:6px;left:6px;right:6px;display:flex;gap:4px;align-items:center}
+  .b-ch{
+    font-size:9px;font-weight:900;color:#fff;background:rgba(28,26,22,.78);
+    border-radius:999px;padding:3.5px 6px;line-height:1;white-space:nowrap;
+  }
+  .b-coll{
+    font-size:9px;font-weight:900;color:#2A2140;background:#E9DEFF;border-radius:999px;
+    padding:3.5px 6px;line-height:1;white-space:nowrap;
+  }
+  .b-done{margin-left:auto;font-size:9px;font-weight:900;color:#fff;background:var(--green);
+    border-radius:999px;padding:3.5px 6px;line-height:1;white-space:nowrap;box-shadow:0 2px 6px rgba(18,184,134,.4)}
+  .play-orb{position:absolute;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.94);
+    color:#1E1D1B;display:flex;align-items:center;justify-content:center;font-size:10px;padding-left:2px;
+    box-shadow:0 3px 9px rgba(0,0,0,.26);left:50%;top:50%;transform:translate(-50%,-50%)}
+  .card-body{padding:8px 10px 10px;display:flex;flex-direction:column;flex:1;gap:3px}
+  .card-name{font-size:13.5px;font-weight:900;line-height:1.25;letter-spacing:-0.4px}
+  .card-series{font-size:10.5px;color:var(--muted);font-weight:700;line-height:1.3}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:6px}
+  .cat-dot{display:inline-flex;align-items:center;gap:4px;font-size:9.5px;font-weight:900;color:var(--muted)}
+  .cat-dot i{width:6px;height:6px;border-radius:50%;display:block}
+  .cat-korea i{background:var(--korea)} .cat-world i{background:var(--world)}
+  .cat-biz i{background:var(--biz)} .cat-collection i{background:var(--coll)}
+  .stamp{
+    font-family:inherit;border:1px solid var(--line);background:#FAF6EF;border-radius:999px;
+    padding:3px 8px;font-size:10px;font-weight:900;cursor:pointer;color:#8B8275;white-space:nowrap;
+  }
+  .card.done .stamp{background:var(--green-soft);color:#0E9C74;border-color:var(--green-line)}
+  .empty{grid-column:1/-1;text-align:center;color:var(--muted);font-size:13px;padding:38px 10px;line-height:1.7}
+  .footer-note{text-align:center;font-size:11px;color:var(--muted);margin:22px 0 0;line-height:1.7}
+
+  /* ---------- player ---------- */
+  .player-backdrop{display:none;position:fixed;inset:0;z-index:80;background:rgba(10,9,8,.72);
+    -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);align-items:flex-end;justify-content:center}
+  .player-backdrop.open{display:flex}
+  .player{
+    width:100%;max-width:520px;background:#17140F;color:#fff;border-radius:22px 22px 0 0;
+    padding:14px 14px calc(16px + env(safe-area-inset-bottom));
+    box-shadow:0 -10px 40px rgba(0,0,0,.45);animation:rise .22s ease;
+  }
+  @keyframes rise{from{transform:translateY(16px);opacity:.65}to{transform:translateY(0);opacity:1}}
+  .player-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:10px}
+  .player-eyebrow{font-size:10px;font-weight:900;letter-spacing:.4px;color:#C8BFAC}
+  .player-title{font-size:17px;font-weight:900;margin-top:3px;line-height:1.25;letter-spacing:-0.4px}
+  .player-sub{font-size:11.5px;color:#B6AD9C;margin-top:3px;font-weight:700;line-height:1.4}
+  .player-close{flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:none;
+    background:rgba(255,255,255,.12);color:#fff;font-size:15px;cursor:pointer;font-family:inherit}
+  .player-note{font-size:11px;line-height:1.5;color:#EBCE74;background:rgba(224,180,22,.13);
+    border-radius:10px;padding:7px 9px;margin-bottom:9px;font-weight:700;word-break:keep-all}
+  .player-frame{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden}
+  .player-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .player-actions{display:flex;gap:8px;margin-top:11px}
+  .p-btn{flex:1;text-align:center;border-radius:12px;padding:11px 8px;font-size:12px;font-weight:900;
+    cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:4px;
+    font-family:inherit;border:none;white-space:nowrap}
+  .p-btn.ghost{background:rgba(255,255,255,.13);color:#fff}
+  .p-btn.read{background:var(--green);color:#fff}
+  .p-btn.read.done{background:rgba(18,184,134,.18);color:#6FE3BC;box-shadow:inset 0 0 0 1px rgba(111,227,188,.5)}
+  .player-nav{display:flex;align-items:center;gap:8px;margin-top:9px}
+  .p-nav{border:1px solid rgba(255,255,255,.16);background:transparent;color:#fff;border-radius:12px;
+    padding:10px 13px;font-size:12px;font-weight:900;cursor:pointer;font-family:inherit;white-space:nowrap}
+  .p-nav.next{background:rgba(255,255,255,.92);color:#17140F;border-color:transparent;flex:1}
+  .p-nav:disabled{opacity:.32}
+  .p-count{flex:0 0 auto;font-size:11px;color:#B6AD9C;font-weight:800;font-variant-numeric:tabular-nums}
+
+  @media (max-width:350px){
+    .deal{padding:8px 9px;gap:8px}
+    .deal-cta{font-size:10.5px;padding:7px 9px}
+    .deal-name{font-size:12px}
+    .card-name{font-size:12.5px}
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- 상단 슬림 구매 배너 (다빈치 테마 위인전 공구) -->
+  <a class="deal" href="https://mkt.shopping.naver.com/link/6aec57d6ea1f7f2ad9085132" target="_blank" rel="noopener noreferrer" aria-label="다빈치 테마 위인전 60권 공구 페이지로 이동">
+    <span class="deal-left">
+      <span class="deal-name">📚 다빈치 테마 위인전 60권 공구</span>
+      <span class="deal-meta"><span class="price">59,000원(무배)</span> · 12/21 순차발송</span>
+    </span>
+    <span class="deal-cta">공구 보러가기 →</span>
+  </a>
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="app-icon">📚</div>
+      <div>
+        <div class="brand-title">바빠맘 초등 위인전</div>
+        <div class="brand-sub">유튜브로 보는 위인전 113편 · 5개 채널</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="searchbar">
+    <span class="ico">🔍</span>
+    <input type="text" class="search-input" id="searchInput" placeholder="위인 이름으로 찾기 (예: 세종, 퀴리, 장영실)" />
+  </div>
+
+  <div class="tabbar" id="tabbar">
+    <button class="tab active" data-cat="all" data-done="0">전체 113</button>
+    <button class="tab" data-cat="korea" data-done="0">🇰🇷 한국 위인 45</button>
+    <button class="tab" data-cat="world" data-done="0">🌍 세계 위인 49</button>
+    <button class="tab" data-cat="biz" data-done="0">💰 경제·혁신 위인 10</button>
+    <button class="tab" data-cat="collection" data-done="0">📺 모음집 9</button>
+    <button class="tab" id="doneTab" data-cat="all" data-done="1">⭐ 봤어요</button>
+  </div>
+
+  <div class="chips" id="chips">
+    <button class="chip active" data-ch="전체">전체</button>
+    <button class="chip" data-ch="한글씽씽">한글씽씽</button>
+    <button class="chip" data-ch="몽이키즈">몽이키즈</button>
+    <button class="chip" data-ch="키즈노미">키즈노미</button>
+    <button class="chip" data-ch="설쌤TV">설쌤TV</button>
+    <button class="chip" data-ch="지니스쿨">지니스쿨</button>
+  </div>
+
+  <div class="progress-wrap">
+    <div class="progress-top">
+      <span class="progress-label" id="progressLabel">우리 아이가 본 위인전</span>
+      <span class="progress-num"><span id="progressDone">0</span> / 113편</span>
+    </div>
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+  </div>
+
+  <div class="section-head">
+    <div>
+      <div class="section-title" id="sectionTitle">전체 113편</div>
+      <div class="section-desc">카드를 누르면 바로 재생돼요</div>
+    </div>
+    <div class="head-actions">
+      <button class="btn-s btn-shuffle" id="shuffleBtn">🔀 섞기</button>
+      <button class="btn-s btn-first" id="firstBtn">▶ 이어보기</button>
+    </div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <p class="footer-note">
+    바빠맘(@busy_m.o.m) · 팔로워 나눔용<br />
+    영상은 각 채널의 유튜브로 연결돼요 · 저작권은 원 제작자에게 있어요<br />
+    '봤어요' 표시는 이 폰에만 저장돼요
+  </p>
+</div>
+
+<!-- 인앱 플레이어 -->
+<div class="player-backdrop" id="playerBackdrop">
+  <div class="player" role="dialog" aria-modal="true" aria-labelledby="playerTitle">
+    <div class="player-head">
+      <div>
+        <div class="player-eyebrow" id="playerEyebrow">한글씽씽 · 씽씽똑똑위인</div>
+        <div class="player-title" id="playerTitle">세종대왕</div>
+        <div class="player-sub" id="playerSub"></div>
+      </div>
+      <button class="player-close" id="playerClose" aria-label="닫기">✕</button>
+    </div>
+    <div class="player-note">화면이 안 나오면 아래 <b>유튜브에서 보기</b>를 눌러주세요. (일부 영상은 앱 안에서 재생이 막혀 있어요)</div>
+    <div class="player-frame" id="playerFrame"></div>
+    <div class="player-actions">
+      <a class="p-btn ghost" id="openYt" href="#" target="_blank" rel="noopener noreferrer">유튜브에서 보기</a>
+      <button class="p-btn read" id="playerReadBtn">봤어요 체크</button>
+    </div>
+    <div class="player-nav">
+      <button class="p-nav" id="prevBtn">◀ 이전</button>
+      <span class="p-count" id="playerCount">1 / 1</span>
+      <button class="p-nav next" id="nextBtn">다음 편 ▶</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const ALL = [{"id":1,"name":"안데르센","vid":"XsLd0xd8f2o","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 01화","kind":"video","title":"안데르센│맞춤법도 몰랐던 안데르센! 어린이 동화 작가가 되다📚 │📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":2,"name":"베토벤","vid":"y3_fbmdY1tM","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 02화","kind":"video","title":"베토벤│빠바바밤!  작곡을 멈줄 수 없어!🎶│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":3,"name":"에디슨","vid":"jFqNbcjx_ic","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 03화","kind":"video","title":"에디슨│호기심이 많은 에디슨! 전구를 만들다?!💡│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":4,"name":"나이팅게일","vid":"cH9ClRYvkok","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 04화","kind":"video","title":"나이팅게일│등불을 든 천사👩‍⚕️🕯│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":5,"name":"라이트 형제","vid":"LEko2fw3dGA","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 05화","kind":"video","title":"라이트 형제│비행기를 타고 하늘을 날다!✈│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":6,"name":"파브르","vid":"qlPDt88qRzA","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 06화","kind":"video","title":"파브르│🐝많은 곤충을 관찰해보자!🦗│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":7,"name":"노벨","vid":"yx7NRXQxjls","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 07화","kind":"video","title":"노벨│좀 더 안전한 화약! 다이너마이트를 만들다│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":8,"name":"셰익스피어","vid":"nHJou0z6BEQ","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 08화","kind":"video","title":"셰익스피어│연극배우에서 극작가가 되다!📝│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":9,"name":"헬렌 켈러","vid":"gH4Ruf4uh_w","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 09화","kind":"video","title":"헬렌켈러│👀수많은 노력 끝에 시각, 청각, 언어 장애를 극복하다!👄 │📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":10,"name":"바흐","vid":"eZd05F_YgRI","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 10화","kind":"video","title":"바흐│첼로 독주곡을 만들다!🎶│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":11,"name":"링컨","vid":"nMAKSHzyn5M","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 11화","kind":"video","title":"에이브러햄 링컨│대통령이 되어 노예를 자유의 몸으로 만들다!👏│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":12,"name":"솔로몬","vid":"F8Lpwsya9Mk","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 12화","kind":"video","title":"솔로몬│해결하기 어려운 문제들을 지혜롭게 해결하다!🧐│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":13,"name":"슈바이처","vid":"7Ebi3J5M9ks","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 13화","kind":"video","title":"슈바이처│아프리카에 아픈 사람들을 치료하다!👨‍⚕️😷│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":14,"name":"이순신","vid":"DeHbWgFDqs8","ch":"한글씽씽","cat":"korea","series":"씽씽똑똑위인 14화","kind":"video","title":"이순신│학익진, 거북선! 뛰어난 전법으로 일본군을 무찌르다⛴│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":15,"name":"세계 위인 10편 모음","vid":"6MPXrT6kTDE","ch":"한글씽씽","cat":"collection","series":"씽씽똑똑위인 연속재생","kind":"collection","title":"세계 위인들 모두 모여라~!📚│10편 연속재생│위인전 모음집│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":16,"name":"루이 브라이","vid":"7CVmz_TUyc8","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 15화","kind":"video","title":"루이 브라이│점자 문자로 세상과 소통하다🤷🏻‍♂️🤷🏻‍♀️│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":17,"name":"이태석 신부","vid":"WNZ8RfVopXc","ch":"한글씽씽","cat":"korea","series":"씽씽똑똑위인 16화","kind":"video","title":"이태석 신부│세상을 치유하다👨🏻‍⚕️│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":18,"name":"퀴리 부인","vid":"VbvPql2EVOY","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 17화","kind":"video","title":"퀴리부인│여성 천재 과학자👩🏻‍⚕️│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":19,"name":"닐 암스트롱","vid":"uH0He9CDYvA","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 18화","kind":"video","title":"닐 암스트롱│인류 최초 달 착륙 비행사👨🏻‍🚀│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":20,"name":"마르코 폴로","vid":"Dy7ViooUH4c","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 19화","kind":"video","title":"마르코 폴로│동방견문록으로 중국을 알리다🌎│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":21,"name":"미켈란젤로","vid":"b-c6djuFG_c","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 20화","kind":"video","title":"미켈란젤로│다비드상과 천지창조를 만들어 낸 예술가🎨│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":22,"name":"모차르트","vid":"Yq4ZcCv0yro","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 21화","kind":"video","title":"모차르트│모두가 들을 수 있는 음악을 작곡한 예술가 🎼│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":23,"name":"레고 크리스티안센","vid":"LLcvL-puZSk","ch":"한글씽씽","cat":"biz","series":"씽씽똑똑위인 22화","kind":"video","title":"고트프레드 키르크 크리스티얀센│레고  블록을 만든 사람❗❕│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":24,"name":"왕가리 마타이","vid":"NMBL3VZREe8","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 23화","kind":"video","title":"왕가리마타이│케냐의 나무 심기 운동가🌳 │📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":25,"name":"반 고흐","vid":"Ef807QyVdJw","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 24화","kind":"video","title":"빈센트 반 고흐│불타는 열정을 가진 화가🖌│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":26,"name":"아멜리아 에어하트","vid":"SDOgv3Kr1VQ","ch":"한글씽씽","cat":"world","series":"씽씽똑똑위인 25화","kind":"video","title":"아멜리아 에어하트│하늘의 퍼스트레이디✈│📖🌈씽씽똑똑위인│한글씽씽│어린이 위인전│위인전"},{"id":27,"name":"장영실","vid":"84JN9FSbQ20","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"장영실 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":28,"name":"허준","vid":"oaBB6-HBJ5A","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"허준 | 위인 동화 | 한국 위인 | 몽이키즈"},{"id":29,"name":"갈릴레이","vid":"o6TR4_xvwRI","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"갈릴레이 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":30,"name":"정약용","vid":"DR_SxE6H3yQ","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"정약용 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":31,"name":"뉴턴","vid":"egNg_4WuG7g","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"뉴턴 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":32,"name":"파브르","vid":"tnNXevgrczU","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"파브르 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":33,"name":"아인슈타인","vid":"I-2gk6hff7I","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"아인슈타인 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":34,"name":"에디슨","vid":"g3exPbhI6PQ","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"에디슨 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":35,"name":"퀴리 부인","vid":"BmiVvnL99Ow","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"퀴리부인 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":36,"name":"빌 게이츠","vid":"n9AD1gijoN4","ch":"몽이키즈","cat":"biz","series":"그림 위인 동화","kind":"video","title":"빌 게이츠 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":37,"name":"잔 다르크","vid":"aZt-jes7WOo","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"잔 다르크 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":38,"name":"이순신","vid":"QFxaxhb8dp4","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"이순신 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":39,"name":"김구","vid":"bEbMD6s1egg","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"김구 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":40,"name":"안창호","vid":"UZFSQ4NfzjY","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"안창호 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":41,"name":"안중근","vid":"sArHRsy82tI","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"안중근 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":42,"name":"유관순","vid":"oFf2UGh4OpQ","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"유관순 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":43,"name":"윤봉길","vid":"41jCEtkUc7o","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"윤봉길 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":44,"name":"장보고","vid":"tHQJWAwVh_E","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"장보고 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":45,"name":"마르코 폴로","vid":"VuDN_6mfykU","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"마르코폴로 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":46,"name":"콜럼버스","vid":"rJ5F0nhFGjc","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"콜롬버스 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":47,"name":"김정호","vid":"L81nuNV2hCg","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"김정호 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":48,"name":"아문센","vid":"9Ctomu8Y7HU","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"아문센 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":49,"name":"라이트 형제","vid":"z33WQO3LaKU","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"라이트 형제 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":50,"name":"레오나르도 다빈치","vid":"YCDcHvScXok","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"레오나르도 다빈치 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":51,"name":"신사임당","vid":"DLJXVl2P2g0","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"신사임당 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":52,"name":"이이(율곡)","vid":"GWTv4dWpn-k","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"이이 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":53,"name":"셰익스피어","vid":"vAhHQwcKOQg","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"셰익스피어 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":54,"name":"김홍도","vid":"iSmPXIKO4XM","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"김홍도 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":55,"name":"베토벤","vid":"4I2u5cC3L04","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"베토벤 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":56,"name":"안데르센","vid":"iqFhVRsv0zA","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"안데르센 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":57,"name":"반 고흐","vid":"ZBq3lx4R5X4","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"고흐 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":58,"name":"석가모니","vid":"RDYMes-GBFg","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"석가모니 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":59,"name":"소크라테스","vid":"P-G6vgQhHeY","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"소크라테스 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":60,"name":"예수 그리스도","vid":"3LRM6OhE_KM","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"예수그리스도 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":61,"name":"페스탈로치","vid":"GQe8qFWoxkE","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"페스탈로치 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":62,"name":"링컨","vid":"O1zFUDaOPWc","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"링컨 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":63,"name":"나이팅게일","vid":"nYizLnzh7ic","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"나이팅게일 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":64,"name":"슈바이처","vid":"E3oYdztimDg","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"슈바이처 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":65,"name":"헬렌 켈러","vid":"MNhi06U70LQ","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"헬렌 켈러 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":66,"name":"방정환","vid":"1t9gGnf3VdQ","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"방정환 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":67,"name":"마더 테레사","vid":"N_RlvhVUJbE","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"마더 테레사 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":68,"name":"을지문덕","vid":"BXKHEH_3lIY","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"을지문덕 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":69,"name":"왕건","vid":"dfvOYKPO1-8","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"왕건 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":70,"name":"강감찬","vid":"dOGSf361LcE","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"강감찬 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":71,"name":"황희","vid":"navg5CjRxXU","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"황희 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":72,"name":"세종대왕","vid":"i_zsFasNyA0","ch":"몽이키즈","cat":"korea","series":"그림 위인 동화","kind":"video","title":"세종대왕 | 위인 동화 | 한국위인 | 몽이키즈"},{"id":73,"name":"알렉산더 대왕","vid":"s4PwnurFytw","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"알렉산더 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":74,"name":"나폴레옹","vid":"KbGqs0ZyNDk","ch":"몽이키즈","cat":"world","series":"그림 위인 동화","kind":"video","title":"나폴레옹 | 위인 동화 | 세계위인 | 몽이키즈"},{"id":75,"name":"광복절 특집","vid":"PeofIbeZgMo","ch":"몽이키즈","cat":"collection","series":"특집 모음","kind":"collection","title":"🇰🇷광복절 특집🇰🇷🔴🔵  | 동화 모음 이야기 | 위인동화 | 몽이키즈"},{"id":76,"name":"화가 특집","vid":"-fv2YK-d0xw","ch":"몽이키즈","cat":"collection","series":"특집 모음","kind":"collection","title":"🎨화가 특집🖌  | 동화 모음 이야기 | 위인동화 | 몽이키즈"},{"id":77,"name":"세종대왕 60분","vid":"Wz7KgjMAzR4","ch":"몽이키즈","cat":"collection","series":"특집 모음","kind":"collection","title":"🤴한글날 특집 세종대왕 60분 반복✍  | 동화 모음 이야기 | 위인동화 | 몽이키즈"},{"id":78,"name":"오프라 윈프리","vid":"BGpPUdx-Yk4","ch":"키즈노미","cat":"biz","series":"초등 경제 위인전","kind":"video","title":"[초등경제위인전] 오프라 윈프리 - 말 한마디로 세상을 바꾼 소녀가 깨달은 부의 비밀"},{"id":79,"name":"세계 경제 위인전 30분","vid":"CwYTEWsHgKk","ch":"키즈노미","cat":"collection","series":"경제 위인 모음","kind":"collection","title":"딱 30분! 아이의 경제머리를 깨우는 세계 경제위인전｜워런 버핏·일론 머스크·신춘호"},{"id":80,"name":"신춘호","vid":"zoOwVmxpGfs","ch":"키즈노미","cat":"biz","series":"초등 경제 위인전","kind":"video","title":"[초등경제위인전] 신춘호 - 전 세계 입맛을 사로잡은 라면 왕이 깨달은 부의 비밀"},{"id":81,"name":"일론 머스크","vid":"5qwSyPHGsxM","ch":"키즈노미","cat":"biz","series":"초등 경제 위인전","kind":"video","title":"[초등경제위인전] 일론 머스크 - 우주 정복자가 12살에 깨달은 부의 비밀"},{"id":82,"name":"워런 버핏","vid":"kOgSXI7hCD4","ch":"키즈노미","cat":"biz","series":"초등 경제 위인전","kind":"video","title":"[초등경제위인전] 워런 버핏 - 전설의 투자자가 6살에 깨달은 부의 비밀"},{"id":83,"name":"넷플릭스 리드 헤이스팅스","vid":"XN8bVRC470M","ch":"키즈노미","cat":"biz","series":"어린이 경제 위인전","kind":"video","title":"어린이경제위인전 | 넷플릭스 창업자 리드헤이팅스와 마크랜돌프 이야기"},{"id":84,"name":"엔비디아 젠슨 황","vid":"9de-OU8FdVU","ch":"키즈노미","cat":"biz","series":"어린이 경제 위인전","kind":"video","title":"어린이경제위인전 | 엔비디아 창업자 젠슨황 이야기"},{"id":85,"name":"경제동화 모음집","vid":"kQX1Qz8PECY","ch":"키즈노미","cat":"collection","series":"경제 위인 모음","kind":"collection","title":"엄마가 틀어주는 경제동화 | 워렌버핏·일론머스크·신춘호·스티브잡스·하워드슐츠 모음집"},{"id":86,"name":"스타벅스 하워드 슐츠","vid":"OsLbj1OxDWQ","ch":"키즈노미","cat":"biz","series":"어린이 경제 위인전","kind":"video","title":"어린이경제위인전 | 스타벅스CEO 하워드슐츠 이야기"},{"id":87,"name":"애플 스티브 잡스","vid":"oBp2ZzTxd3s","ch":"키즈노미","cat":"biz","series":"어린이 경제 위인전","kind":"video","title":"어린이경제위인전 | 애플 창업자 스티브잡스 이야기"},{"id":88,"name":"세종대왕","vid":"UD6ueJdgnug","ch":"설쌤TV","cat":"korea","series":"한국사 대모험 1화","kind":"video","title":"1화 본편💖 세종대왕을 만나 한글을 묻다 l 한국사 대모험 애니메이션🌺"},{"id":89,"name":"이순신","vid":"YQisx_-C8Jg","ch":"설쌤TV","cat":"korea","series":"한국사 대모험 2화","kind":"video","title":"2화 본편💖 이순신을 만나 진정한 영웅을 묻다 l 한국사 대모험 애니메이션🌺"},{"id":90,"name":"안중근","vid":"jBoiPA2BCpw","ch":"설쌤TV","cat":"korea","series":"한국사 대모험 3화","kind":"video","title":"3화 본편💖 도마 안중근, 일본 제국주의의 심장을 쏘다 l 한국사 대모험 애니메이션🌺"},{"id":91,"name":"허준","vid":"RgvLRH5wW0U","ch":"설쌤TV","cat":"korea","series":"한국사 대모험 4화","kind":"video","title":"4화 본편💖 조선 최고의 명의 허준에게 로빈을 데려가다 l 한국사 대모험 애니메이션🌺"},{"id":92,"name":"단군왕검","vid":"s32G8JVGBgc","ch":"설쌤TV","cat":"korea","series":"한국사 대모험 5화","kind":"video","title":"5화 본편💖 단군에게 '단군왕검'이 무엇이냐 묻다 l 한국사 대모험 애니메이션🌺"},{"id":93,"name":"선덕여왕","vid":"g6aa2BiYp6E","ch":"설쌤TV","cat":"korea","series":"한국사 대모험 6화","kind":"video","title":"6화 본편💖 선덕여왕에게 첨성대를 묻다 l 한국사 대모험 애니메이션🌺"},{"id":94,"name":"정약용","vid":"SCSXiMdLpPk","ch":"설쌤TV","cat":"korea","series":"한국사 대모험 7화","kind":"video","title":"7화 본편💖 정약용에게 수원화성을 묻다 l 한국사 대모험 애니메이션🌺"},{"id":95,"name":"정조","vid":"CD06S2gpkWw","ch":"설쌤TV","cat":"korea","series":"한국사 대모험 8화","kind":"video","title":"8화 본편💖 정조대왕이 백성을 사랑했던 이유 l 한국사 대모험 애니메이션🌺"},{"id":96,"name":"김홍도","vid":"e9bjz3gWUgc","ch":"설쌤TV","cat":"korea","series":"한국사 대모험 9화","kind":"video","title":"9화 본편💖 김홍도에게 그림 어떻게 하면 잘 그리는지 묻다 | 한국사 대모험 애니메이션🌺"},{"id":97,"name":"김정호","vid":"kInWJ67gxUg","ch":"설쌤TV","cat":"korea","series":"한국사 대모험 10화","kind":"video","title":"10화 본편💖 지리덕후 김정호와 함께 지도를 만들어 보다 | 한국사 대모험 애니메이션🌺"},{"id":98,"name":"김유신","vid":"O7rYna9w_9Q","ch":"설쌤TV","cat":"korea","series":"한국사 대모험 11화","kind":"video","title":"11화 본편💖 온달, 신라 명장 김유신과 함께 전투에 임하다⁉️⚔️😱 | 한국사 대모험 애니메이션🌺"},{"id":99,"name":"왕건","vid":"ycVYrDQMhHo","ch":"설쌤TV","cat":"korea","series":"한국사 대모험 12화","kind":"video","title":"12화 본편💖 왕건에게 어떻게 원수를 용서하는지 묻다 | 한국사 대모험 애니메이션🌺"},{"id":100,"name":"장영실","vid":"9az3ozp04Qw","ch":"설쌤TV","cat":"korea","series":"한국사 대모험 13화","kind":"video","title":"13화 본편💖 장영실에게 시간을 묻다 | 한국사 대모험 애니메이션🌺"},{"id":101,"name":"1~7화 이어보기 (150분)","vid":"mYuPAXxEJpM","ch":"설쌤TV","cat":"collection","series":"이어보기","kind":"collection","title":"[🌺한국사 대모험 애니메이션] 1~7화 이어보기 (150분)💖 | 세종대왕 이순신 안중근 허준 단군왕검 선덕여왕 정약용"},{"id":102,"name":"8~13화 이어보기 (140분)","vid":"VVXsubg0kL4","ch":"설쌤TV","cat":"collection","series":"이어보기","kind":"collection","title":"[🌺한국사 대모험 애니메이션] 8~13화 이어보기 (140분)💖 | 정조 김홍도 김정호 김유신 왕건 장영실"},{"id":103,"name":"1~13화 전회차 (5시간)","vid":"lN0Afk9N60Q","ch":"설쌤TV","cat":"collection","series":"이어보기","kind":"collection","title":"[🌺한국사 대모험 애니메이션] 1~13화 전회차 이어보기 (5시간)💖 | 세종대왕 이순신 안중근 허준 단군왕검 선덕여왕 정약용 정조 김홍도 김정호 김유신 왕건 장영실"},{"id":104,"name":"유관순 열사 1편","vid":"FhmMf46CdGk","ch":"지니스쿨","cat":"korea","series":"한국 위인전","kind":"video","title":"[3.1운동 특집] 유관순 열사 #1 | 태극기 그리기 | 한국 위인전 | 한국사 근현대사 애니메이션  ★ 지니스쿨 역사"},{"id":105,"name":"유관순 열사 2편","vid":"kyFn2G7dA24","ch":"지니스쿨","cat":"korea","series":"한국 위인전","kind":"video","title":"[3.1운동 특집] 유관순 열사 #2 | 대한민국 만세운동 | 한국 위인전 | 한국 근현대사 애니메이션 ★ 지니스쿨 역사"},{"id":106,"name":"장영실","vid":"1Z19a8JmFEM","ch":"지니스쿨","cat":"korea","series":"조선왕조실록","kind":"video","title":"조선 최고의 과학자 장영실 | 어린이 조선왕조실록 | 초등 이야기 한국사 조선시대 ★ 지니스쿨 역사"},{"id":107,"name":"세종, 왕이 되다","vid":"epg1rdxSkpE","ch":"지니스쿨","cat":"korea","series":"조선왕조실록","kind":"video","title":"세종, 왕이 되다! | 조선시대 역사만화 | 어린이 조선왕조실록 | 초등 이야기 한국사 ★ 지니스쿨 역사"},{"id":108,"name":"허준의 동의보감","vid":"XsIADSn5YxA","ch":"지니스쿨","cat":"korea","series":"한국 위인전","kind":"video","title":"허준의 '동의보감' | 조선시대 최고의 의사 | 한국 위인★지니스쿨 역사"},{"id":109,"name":"이순신 장군과 임진왜란","vid":"jYGSDUV5a1M","ch":"지니스쿨","cat":"korea","series":"조선왕조실록","kind":"video","title":"이순신 장군과 임진왜란- 한산, 명량, 노량 | 불멸의 이순신 특집 | 어린이 조선왕조실록 | 초등 이야기 한국사 조선시대 ★ 지니스쿨 역사"},{"id":110,"name":"광개토대왕","vid":"-OdgjlmFSZw","ch":"지니스쿨","cat":"korea","series":"삼국유사 삼국사기","kind":"video","title":"천하무적 고구려 광개토대왕 | 어린이 삼국유사 삼국사기 | 초등 이야기 한국사 삼국시대 ★ 지니스쿨 역사"},{"id":111,"name":"을지문덕","vid":"1s2nlls-OnM","ch":"지니스쿨","cat":"korea","series":"삼국유사 삼국사기","kind":"video","title":"살수대첩의 영웅, 을지문덕 장군 승리 | 제2차 고구려 vs 수나라 | 어린이 삼국유사 삼국사기 | 초등 이야기 한국사 삼국시대 ★ 지니스쿨 역사"},{"id":112,"name":"백범 김구","vid":"P3eG68iRa1k","ch":"지니스쿨","cat":"korea","series":"근현대사 스토리","kind":"video","title":"8.15 독립같지 않은 독립 | 광복과 분단, 백범 김구 | 카이로 회담, 포츠담 선언 | 근현대사 스토리 애니메이션 | 초등 이야기 한국사 ★ 지니스쿨 역사"},{"id":113,"name":"녹두장군 전봉준","vid":"m-YBfKWlyCQ","ch":"지니스쿨","cat":"korea","series":"조선왕조실록","kind":"video","title":"녹두장군 전봉준! 1차 동학농민운동 | 어린이 조선왕조실록 | 초등 이야기 한국사 조선시대 ★지니스쿨 역사"}];
+const CH_COLOR = {"한글씽씽":"#D9534F","몽이키즈":"#3D7BC8","키즈노미":"#0E9C74","설쌤TV":"#B4802A","지니스쿨":"#8158C7"};
+const CAT_LABEL = {korea:"한국",world:"세계",biz:"경제·혁신",collection:"모음집"};
+
+let curCat = "all";
+let curCh = "전체";
+let onlyDone = false;
+let q = "";
+let order = ALL.slice();
+let doneSet = new Set();
+try { doneSet = new Set((JSON.parse(localStorage.getItem("great_done_v1") || "[]") || []).map(Number)); } catch(e){ doneSet = new Set(); }
+
+const grid = document.getElementById("grid");
+const searchInput = document.getElementById("searchInput");
+const progressDone = document.getElementById("progressDone");
+const progressFill = document.getElementById("progressFill");
+const progressLabel = document.getElementById("progressLabel");
+const sectionTitle = document.getElementById("sectionTitle");
+
+function saveDone(){
+  try { localStorage.setItem("great_done_v1", JSON.stringify([...doneSet])); } catch(e){}
+  progressDone.textContent = doneSet.size;
+  progressFill.style.width = (doneSet.size / Math.max(1, ALL.length) * 100).toFixed(1) + "%";
+  const dt = document.getElementById("doneTab");
+  if (dt) dt.textContent = "⭐ 봤어요 " + doneSet.size;
+}
+
+function visibleList(){
+  const needle = q.trim().toLowerCase();
+  return order.filter(function(it){
+    if (curCat !== "all" && it.cat !== curCat) return false;
+    if (curCh !== "전체" && it.ch !== curCh) return false;
+    if (onlyDone && !doneSet.has(it.id)) return false;
+    if (needle) {
+      const hay = (it.name + " " + it.series + " " + it.ch + " " + CAT_LABEL[it.cat]).toLowerCase();
+      if (!hay.includes(needle)) return false;
+    }
+    return true;
+  });
+}
+
+function cardHTML(it){
+  const done = doneSet.has(it.id);
+  return '<div class="card ' + (done ? 'done' : '') + '" data-id="' + it.id + '">' +
+    '<div class="cover">' +
+      '<img src="https://i.ytimg.com/vi/' + it.vid + '/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="this.classList.add(\'hide\')" />' +
+      '<div class="cover-shade"></div>' +
+      '<div class="badges">' +
+        '<span class="b-ch">' + it.ch + '</span>' +
+        (it.kind === 'collection' ? '<span class="b-coll">모음</span>' : '') +
+        (done ? '<span class="b-done">봤어요</span>' : '') +
+      '</div>' +
+      '<div class="play-orb">▶</div>' +
+    '</div>' +
+    '<div class="card-body">' +
+      '<div class="card-name">' + it.name + '</div>' +
+      '<div class="card-series">' + it.series + '</div>' +
+      '<div class="card-foot">' +
+        '<span class="cat-dot cat-' + it.cat + '"><i></i>' + CAT_LABEL[it.cat] + '</span>' +
+        '<button class="stamp" data-stamp="' + it.id + '">' + (done ? '✓ 봤어요' : '봤어요') + '</button>' +
+      '</div>' +
+    '</div>' +
+  '</div>';
+}
+
+function render(){
+  const list = visibleList();
+  const catName = curCat === "all" ? "전체" : CAT_LABEL[curCat];
+  sectionTitle.textContent = (onlyDone ? "⭐ 봤어요 · " : "") + catName + " " + list.length + "편" + (curCh !== "전체" ? " · " + curCh : "");
+  grid.innerHTML = list.length
+    ? list.map(cardHTML).join("")
+    : '<div class="empty">조건에 맞는 영상이 없어요.<br />검색어를 지우거나 다른 탭을 눌러보세요.</div>';
+  document.getElementById("firstBtn").disabled = list.length === 0;
+}
+
+/* ---------------- filters ---------------- */
+document.getElementById("tabbar").addEventListener("click", function(e){
+  const b = e.target.closest(".tab"); if (!b) return;
+  if (b.dataset.done === "1") {
+    onlyDone = !onlyDone;
+    b.classList.toggle("active", onlyDone);
+  } else {
+    curCat = b.dataset.cat; onlyDone = false;
+    document.querySelectorAll(".tab").forEach(function(t){
+      if (t.dataset.done === "1") t.classList.remove("active");
+      else t.classList.toggle("active", t === b);
+    });
+  }
+  render();
+});
+
+document.getElementById("chips").addEventListener("click", function(e){
+  const b = e.target.closest(".chip"); if (!b) return;
+  curCh = b.dataset.ch;
+  document.querySelectorAll(".chip").forEach(function(c){ c.classList.toggle("active", c === b); });
+  render();
+});
+
+let qTimer = null;
+searchInput.addEventListener("input", function(e){
+  const v = e.target.value;
+  clearTimeout(qTimer);
+  qTimer = setTimeout(function(){ q = v; render(); }, 120);
+});
+
+document.getElementById("shuffleBtn").addEventListener("click", function(){
+  order = order.slice().sort(function(){ return Math.random() - 0.5; });
+  render();
+});
+
+/* ---------------- player ---------------- */
+const player = { open:false, list:[], index:0 };
+const backdrop = document.getElementById("playerBackdrop");
+const frame = document.getElementById("playerFrame");
+const eyebrow = document.getElementById("playerEyebrow");
+const pTitle = document.getElementById("playerTitle");
+const pSub = document.getElementById("playerSub");
+const pCount = document.getElementById("playerCount");
+const openYt = document.getElementById("openYt");
+const readBtn = document.getElementById("playerReadBtn");
+const prevBtn = document.getElementById("prevBtn");
+const nextBtn = document.getElementById("nextBtn");
+
+function currentItem(){ return player.list[player.index] || null; }
+
+function loadItem(it){
+  if (!it) return;
+  frame.innerHTML = '<iframe src="https://www.youtube.com/embed/' + it.vid + '?autoplay=1&playsinline=1&rel=0&modestbranding=1" ' +
+    'title="' + it.name.replace(/"/g, '') + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" ' +
+    'allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+  eyebrow.textContent = it.ch + " · " + it.series;
+  pTitle.textContent = it.name;
+  pSub.textContent = CAT_LABEL[it.cat] + (it.kind === "collection" ? " · 모음 영상" : "") + " · " + it.ch + " 유튜브";
+  openYt.href = "https://www.youtube.com/watch?v=" + it.vid;
+  pCount.textContent = (player.index + 1) + " / " + player.list.length;
+  prevBtn.disabled = player.index <= 0;
+  nextBtn.disabled = player.index >= player.list.length - 1;
+  syncReadBtn();
+}
+
+function syncReadBtn(){
+  const it = currentItem(); if (!it) return;
+  if (doneSet.has(it.id)) { readBtn.textContent = "✓ 봤어요"; readBtn.classList.add("done"); }
+  else { readBtn.textContent = "봤어요 체크"; readBtn.classList.remove("done"); }
+}
+
+function openPlayer(id){
+  const list = visibleList();
+  const idx = list.findIndex(function(x){ return x.id === id; });
+  if (idx < 0) return;
+  player.list = list; player.index = idx; player.open = true;
+  backdrop.classList.add("open");
+  document.body.classList.add("locked");
+  loadItem(currentItem());
+}
+
+function closePlayer(){
+  player.open = false;
+  backdrop.classList.remove("open");
+  document.body.classList.remove("locked");
+  frame.innerHTML = "";
+}
+
+function step(d){
+  const n = player.index + d;
+  if (n < 0 || n >= player.list.length) return;
+  player.index = n; loadItem(currentItem());
+}
+
+grid.addEventListener("click", function(e){
+  const stamp = e.target.closest("[data-stamp]");
+  if (stamp) {
+    e.stopPropagation();
+    toggleDone(Number(stamp.dataset.stamp));
+    return;
+  }
+  const card = e.target.closest(".card");
+  if (card) openPlayer(Number(card.dataset.id));
+});
+
+function toggleDone(id){
+  if (doneSet.has(id)) doneSet.delete(id); else doneSet.add(id);
+  saveDone(); render();
+  if (player.open) syncReadBtn();
+}
+
+readBtn.addEventListener("click", function(){ const it = currentItem(); if (it) toggleDone(it.id); });
+prevBtn.addEventListener("click", function(){ step(-1); });
+nextBtn.addEventListener("click", function(){ step(1); });
+document.getElementById("playerClose").addEventListener("click", closePlayer);
+backdrop.addEventListener("click", function(e){ if (e.target === backdrop) closePlayer(); });
+document.addEventListener("keydown", function(e){ if (e.key === "Escape" && player.open) closePlayer(); });
+
+document.getElementById("firstBtn").addEventListener("click", function(){
+  const list = visibleList();
+  if (!list.length) return;
+  const next = list.find(function(x){ return !doneSet.has(x.id); }) || list[0];
+  openPlayer(next.id);
+});
+
+saveDone();
+render();
+</script>
+</body>
+</html>
