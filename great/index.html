@@ -96,7 +96,13 @@
   /* ---------- progress ---------- */
   .progress-wrap{margin:2px 0 12px}
   .progress-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;gap:8px}
-  .progress-label{font-size:11.5px;font-weight:800;color:var(--muted)}
+  .progress-label{font-size:11.5px;font-weight:800;color:var(--muted);white-space:nowrap}
+  .progress-right{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+  .done-filter{
+    font-family:inherit;border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:4px 9px;font-size:10.5px;font-weight:900;color:#8B8275;cursor:pointer;white-space:nowrap;
+  }
+  .done-filter.on{background:var(--green-soft);border-color:var(--green-line);color:#0E9C74}
   .progress-num{font-size:11.5px;font-weight:900;color:var(--ink);font-variant-numeric:tabular-nums}
   .progress-bar{height:7px;border-radius:999px;background:#EDE4D4;overflow:hidden}
   .progress-fill{height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,#E7C26C,#12B886);transition:width .3s ease}
@@ -212,8 +218,8 @@
     <div class="brand">
       <div class="app-icon">📚</div>
       <div>
-        <div class="brand-title">바빠맘 초등 위인전</div>
-        <div class="brand-sub">유튜브로 보는 위인전 113편 · 5개 채널</div>
+        <div class="brand-title">바빠맘 초등 위인전 유튜브</div>
+        <div class="brand-sub">5개 채널 위인전 113편 모음</div>
       </div>
     </div>
   </div>
@@ -229,7 +235,6 @@
     <button class="tab" data-cat="world" data-done="0">🌍 세계 위인 49</button>
     <button class="tab" data-cat="biz" data-done="0">💰 경제·혁신 위인 10</button>
     <button class="tab" data-cat="collection" data-done="0">📺 모음집 9</button>
-    <button class="tab" id="doneTab" data-cat="all" data-done="1">⭐ 봤어요</button>
   </div>
 
   <div class="chips" id="chips">
@@ -244,7 +249,10 @@
   <div class="progress-wrap">
     <div class="progress-top">
       <span class="progress-label" id="progressLabel">우리 아이가 본 위인전</span>
-      <span class="progress-num"><span id="progressDone">0</span> / 113편</span>
+      <span class="progress-right">
+        <span class="progress-num"><span id="progressDone">0</span> / 113편</span>
+        <button class="done-filter" id="doneFilter" aria-pressed="false">⭐ 봤어요만</button>
+      </span>
     </div>
     <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
   </div>
@@ -318,8 +326,8 @@ function saveDone(){
   try { localStorage.setItem("great_done_v1", JSON.stringify([...doneSet])); } catch(e){}
   progressDone.textContent = doneSet.size;
   progressFill.style.width = (doneSet.size / Math.max(1, ALL.length) * 100).toFixed(1) + "%";
-  const dt = document.getElementById("doneTab");
-  if (dt) dt.textContent = "⭐ 봤어요 " + doneSet.size;
+  const df = document.getElementById("doneFilter");
+  if (df) { df.classList.toggle("on", onlyDone); df.setAttribute("aria-pressed", onlyDone ? "true" : "false"); }
 }
 
 function visibleList(){
@@ -373,16 +381,14 @@ function render(){
 /* ---------------- filters ---------------- */
 document.getElementById("tabbar").addEventListener("click", function(e){
   const b = e.target.closest(".tab"); if (!b) return;
-  if (b.dataset.done === "1") {
-    onlyDone = !onlyDone;
-    b.classList.toggle("active", onlyDone);
-  } else {
-    curCat = b.dataset.cat; onlyDone = false;
-    document.querySelectorAll(".tab").forEach(function(t){
-      if (t.dataset.done === "1") t.classList.remove("active");
-      else t.classList.toggle("active", t === b);
-    });
-  }
+  curCat = b.dataset.cat;
+  document.querySelectorAll(".tab").forEach(function(t){ t.classList.toggle("active", t === b); });
+  render();
+});
+
+document.getElementById("doneFilter").addEventListener("click", function(){
+  onlyDone = !onlyDone;
+  saveDone();
   render();
 });
 
