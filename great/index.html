@@ -26,6 +26,7 @@
     background:var(--bg); color:var(--ink);
     padding-bottom:calc(34px + env(safe-area-inset-bottom));
     -webkit-font-smoothing:antialiased; letter-spacing:-0.2px;
+    word-break:keep-all; overflow-wrap:break-word;
   }
   body.locked{overflow:hidden}
   .container{max-width:520px;margin:0 auto;padding:10px 16px 0}
@@ -194,6 +195,10 @@
   .p-nav:disabled{opacity:.32}
   .p-count{flex:0 0 auto;font-size:11px;color:#B6AD9C;font-weight:800;font-variant-numeric:tabular-nums}
 
+  @media (max-width:360px){
+    .section-head{flex-wrap:wrap;row-gap:8px}
+    .head-actions{margin-left:auto}
+  }
   @media (max-width:350px){
     .deal{padding:8px 9px;gap:8px}
     .deal-cta{font-size:10.5px;padding:7px 9px}
@@ -371,7 +376,9 @@ function cardHTML(it){
 function render(){
   const list = visibleList();
   const catName = curCat === "all" ? "전체" : CAT_LABEL[curCat];
-  sectionTitle.textContent = (onlyDone ? "⭐ 봤어요 · " : "") + catName + " " + list.length + "편" + (curCh !== "전체" ? " · " + curCh : "");
+  sectionTitle.textContent = onlyDone
+    ? "⭐ 봤어요 " + list.length + "편" + (curCh !== "전체" ? " · " + curCh : "")
+    : catName + " " + list.length + "편" + (curCh !== "전체" ? " · " + curCh : "");
   grid.innerHTML = list.length
     ? list.map(cardHTML).join("")
     : '<div class="empty">조건에 맞는 영상이 없어요.<br />검색어를 지우거나 다른 탭을 눌러보세요.</div>';
