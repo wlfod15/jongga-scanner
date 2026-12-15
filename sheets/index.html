@@ -132,6 +132,64 @@
   footer .sign{font-weight:800;color:var(--ink2);font-size:13px}
   @media (min-width:430px){ h1{font-size:25px} }
 
+  /* ---------- 다빈치 위인전 슬림 배너 (진행 중 공구) ---------- */
+  .dv-banner{
+    position:relative;display:block;height:140px;margin:16px 0 0;
+    border-radius:16px;overflow:hidden;text-decoration:none;
+    border:1px solid #E6D5C2;background:#3B2A1D;
+    box-shadow:0 6px 18px rgba(96,66,40,.14);
+    -webkit-tap-highlight-color:transparent;
+  }
+  .dv-banner:active{transform:scale(.995)}
+  .dv-banner .dv-bg{
+    position:absolute;inset:0;width:100%;height:100%;display:block;
+    object-fit:cover;object-position:62% 66%;
+  }
+  .dv-banner .dv-shade{
+    position:absolute;inset:0;z-index:1;
+    background:linear-gradient(180deg,rgba(38,24,15,.10) 0%,rgba(38,24,15,.22) 55%,rgba(38,24,15,.10) 100%);
+  }
+  .dv-banner .dv-panel{
+    position:absolute;left:0;right:0;bottom:0;height:90px;z-index:2;
+    background:linear-gradient(180deg,rgba(255,252,247,0) 0%,rgba(255,252,247,.45) 15%,rgba(255,252,247,.88) 33%,rgba(255,252,247,.97) 52%,rgba(255,252,247,.99) 100%);
+  }
+  .dv-banner .dv-tag{
+    position:absolute;top:9px;left:9px;z-index:2;
+    display:inline-flex;align-items:center;gap:4px;
+    padding:4px 9px;border-radius:999px;
+    background:rgba(255,255,255,.95);
+    -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+    color:#A24C2C;font-size:10.5px;font-weight:800;letter-spacing:-0.2px;line-height:1.35;
+    box-shadow:0 2px 8px rgba(50,30,10,.20);
+  }
+  .dv-banner .dv-tag i{flex:0 0 auto;width:5px;height:5px;border-radius:50%;background:var(--accent);display:block}
+  .dv-banner .dv-body{position:absolute;left:11px;right:11px;bottom:9px;z-index:2}
+  .dv-banner .dv-title{
+    display:block;color:var(--ink);font-size:15px;font-weight:800;
+    letter-spacing:-0.6px;line-height:1.28;
+  }
+  .dv-banner .dv-row{display:flex;align-items:center;gap:8px;margin-top:4px}
+  .dv-banner .dv-sub{
+    flex:1 1 auto;min-width:0;color:#4A3F39;
+    font-size:10.5px;font-weight:700;letter-spacing:-0.35px;line-height:1.4;
+  }
+  .dv-banner .dv-cta{
+    flex:0 0 auto;display:inline-flex;align-items:center;gap:3px;white-space:nowrap;
+    height:26px;padding:0 8px;border-radius:8px;
+    background:linear-gradient(135deg,#D4753F 0%,#C2603C 60%,#A24C2C 100%);
+    color:#fff;font-size:11.5px;font-weight:800;letter-spacing:-0.3px;line-height:1;
+    box-shadow:0 3px 9px rgba(120,50,20,.38);
+  }
+  .dv-banner .dv-cta .ar{font-size:10.5px;opacity:.9}
+  @media (max-width:374px){
+    .dv-banner{height:148px}
+    .dv-banner .dv-panel{height:104px}
+    .dv-banner .dv-title{font-size:14px}
+    .dv-banner .dv-row{flex-direction:column;align-items:stretch;gap:6px}
+    .dv-banner .dv-sub{flex:none;width:100%}
+    .dv-banner .dv-cta{align-self:flex-end}
+  }
+
 </style>
 </head>
 <body>
@@ -142,6 +200,20 @@
     <h1>유치원~중등 무료 학습지 모음</h1>
     <p class="sub">바빠맘이 직접 확인하고 고른 13곳</p>
     <p class="intro">학습지 사려다 멈춘 적 있으시죠. 프린트만 하면 되는 곳들만 모았어요.<br />가입 없이 바로 뽑아 쓸 수 있는 곳이 대부분이라, 아이가 갑자기 숙제를 들고 올 때 <b>열어 쓰기 좋아요</b>.</p>
+
+    <a class="dv-banner" href="https://mkt.shopping.naver.com/link/6aec57d6ea1f7f2ad9085132" target="_blank" rel="noopener noreferrer" aria-label="다빈치 테마 위인전 60권 세트 · 59,000원 공구 페이지로 이동">
+      <img class="dv-bg" src="https://wlfod15.github.io/jongga-scanner/great/davinci-cover.jpg" width="700" height="700" alt="나우에듀 다빈치 테마 위인전 60권 세트" loading="lazy" decoding="async" />
+      <span class="dv-shade"></span>
+      <span class="dv-panel"></span>
+      <span class="dv-tag"><i></i>지금 공구 중 · 60권 59,000원</span>
+      <span class="dv-body">
+        <span class="dv-title">5분이면 읽는 겨울방학 틈새 독서 위인전</span>
+        <span class="dv-row">
+          <span class="dv-sub">핵심만 담은 얇고 쉬운 900원대 반값 위인전 세트</span>
+          <span class="dv-cta">보러 가기 <span class="ar">→</span></span>
+        </span>
+      </span>
+    </a>
   </header>
 </div>
 
