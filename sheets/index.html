@@ -199,6 +199,47 @@
     .dv-cap .s{font-size:12px}
   }
 
+  /* ---------- 제본기 공구 슬림 배너 (12/16 낮 12시 마감) ---------- */
+  .pc-deal{margin:15px 0 0}
+  .pc-dealbar{
+    display:flex;align-items:center;gap:6px;flex-wrap:wrap;
+    padding:0 3px 8px;font-size:12px;font-weight:800;letter-spacing:-0.3px;color:var(--ink);
+  }
+  .pc-dealbar i{width:7px;height:7px;border-radius:50%;background:#0E7C5A;display:block;flex:0 0 auto}
+  .pc-dealbar .when{color:#0A6A4C;font-weight:900}
+  .pc-card{
+    display:flex;align-items:center;justify-content:space-between;gap:9px;
+    background:linear-gradient(165deg,#FFFFFF,#F2FAF6);
+    border:1px solid #C9E7D9;border-radius:16px;padding:10px 12px;
+    box-shadow:0 5px 14px rgba(14,124,90,.09);
+    text-decoration:none;color:var(--ink);
+  }
+  .pc-card:active{transform:scale(.995)}
+  .pc-left{min-width:0;flex:1 1 auto;display:block}
+  .pc-name{display:block;font-size:13px;font-weight:800;color:#14261F;letter-spacing:-0.4px;line-height:1.3;margin:0 0 2px}
+  .pc-price{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap}
+  .pc-price .now{font-size:19px;font-weight:900;color:#0A5F45;letter-spacing:-0.7px;line-height:1.15}
+  .pc-price .off{
+    font-size:10.5px;font-weight:900;color:#8A2B0A;background:#FFE8D6;border:1px solid #F7CFB0;
+    border-radius:999px;padding:0 6px;line-height:1.6;align-self:center;letter-spacing:-0.2px;
+  }
+  .pc-price .ship{font-size:11px;font-weight:700;color:#7A6E62;letter-spacing:-0.2px}
+  .pc-btn{
+    flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:4px;
+    min-height:41px;padding:0 12px;border-radius:13px;
+    background:linear-gradient(135deg,#12996E 0%,#0E7C5A 55%,#0A6A4C 100%);
+    color:#fff;font-size:13.5px;font-weight:900;letter-spacing:-0.4px;white-space:nowrap;
+    box-shadow:0 6px 14px rgba(14,124,90,.24);
+  }
+  .pc-btn .ar{font-size:12.5px;opacity:.95}
+  @media (max-width:374px){
+    .pc-card{padding:9px 10px;gap:7px}
+    .pc-name{font-size:12.5px}
+    .pc-price .now{font-size:18px}
+    .pc-price .ship{font-size:10.5px}
+    .pc-btn{min-height:39px;padding:0 10px;font-size:13px;border-radius:12px;gap:3px}
+  }
+
 </style>
 </head>
 <body>
@@ -209,6 +250,17 @@
     <h1>유치원~중등 무료 학습지 모음</h1>
     <p class="sub">바빠맘이 직접 확인하고 고른 13곳</p>
     <p class="intro">학습지 사려다 멈춘 적 있으시죠. 프린트만 하면 되는 곳들만 모았어요.<br />아이가 갑자기 숙제를 들고 올 때 <b>열어 쓰기 좋아요</b>.</p>
+
+    <div class="pc-deal" id="punch-deal-banner">
+      <div class="pc-dealbar"><i></i><span>제본기 공구</span><span class="when">오늘(12/16) 낮 12시까지 연장</span></div>
+      <a class="pc-card" href="https://mkt.shopping.naver.com/link/69b108d39b7f880ecd682812" target="_blank" rel="noopener noreferrer" aria-label="펀칭슬라이드 제본기 · 48,900원 구매 페이지로 이동">
+        <span class="pc-left">
+          <span class="pc-name">펀칭슬라이드 제본기 · 30공</span>
+          <span class="pc-price"><span class="now">48,900원</span><span class="off">38%</span><span class="ship">전 옵션 무료배송</span></span>
+        </span>
+        <span class="pc-btn">구매하기 <span class="ar">→</span></span>
+      </a>
+    </div>
 
     <div class="dv-deal">
       <div class="dv-dealbar"><i></i><span>바빠맘 공구</span><i class="dot-amber"></i><span class="when">12/21(월) 예약 순차 발송</span></div>
@@ -260,6 +312,23 @@
 </main>
 
 <script>
+/* ---------- 제본기 공구 배너: 2026-12-16 12:00(KST) 이후 자동 숨김 ---------- */
+(function(){
+  var banner = document.getElementById("punch-deal-banner");
+  if(!banner) return;
+  var DEADLINE = new Date("2026-12-16T12:00:00+09:00").getTime();
+  if(Date.now() >= DEADLINE){
+    banner.style.display = "none";
+  }else{
+    var timer = setInterval(function(){
+      if(Date.now() >= DEADLINE){
+        banner.style.display = "none";
+        clearInterval(timer);
+      }
+    }, 15000);
+  }
+})();
+
 const SITES = [
   {
     name:"모두매쓰", url:"https://www.modoo-math.com/",
