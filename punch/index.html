@@ -4,10 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <meta name="theme-color" content="#F4F8F5" />
-<title>펀칭슬라이드 제본기 공구 · 바빠맘 구매 가이드</title>
-<meta name="description" content="학습지·문제집·프린트물을 한 권으로. 두 번 실패하고 세 번째에 정착한 30공 펀칭슬라이드 제본기, 옵션 4종 구성과 실제 사용 팁까지 정리했어요. 12/16(수) 낮 12시까지 연장 공구해요." />
-<meta property="og:title" content="펀칭슬라이드 제본기 공구 · 바빠맘 구매 가이드" />
-<meta property="og:description" content="문제집 1권 타공 5분, 제본 10분. 옵션 4종과 실제 사용 팁을 한 페이지에 정리했어요." />
+<title>펀칭슬라이드 제본기 · 바빠맘 2차 공구 마감 안내</title>
+<meta name="description" content="두 번 실패하고 세 번째에 정착한 30공 펀칭슬라이드 제본기. 바빠맘 2차 공구는 12/14(월)에 마감됐어요. 다음 공구 일정은 인스타그램 @busy_m.o.m에서 가장 먼저 알려드려요." />
+<meta property="og:title" content="펀칭슬라이드 제본기 · 바빠맘 2차 공구 마감 안내" />
+<meta property="og:description" content="이번 2차 공구는 마감됐어요. 다음 공구 일정은 인스타그램 @busy_m.o.m에서 가장 먼저 알려드려요." />
 <meta property="og:image" content="https://wlfod15.github.io/jongga-scanner/punch/img/hero.jpg" />
 <meta property="og:type" content="article" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E7C5A'/%3E%3Ctext x='50' y='70' font-size='54' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3E%E2%97%8F%3C/text%3E%3C/svg%3E" />
@@ -29,7 +29,7 @@
     font-size:16px; line-height:1.9; letter-spacing:-0.2px;
     word-break:keep-all; overflow-wrap:break-word;
     -webkit-font-smoothing:antialiased;
-    padding:0 0 calc(104px + env(safe-area-inset-bottom));
+    padding:0 0 calc(36px + env(safe-area-inset-bottom));
   }
   .wrap{max-width:600px;margin:0 auto;padding:0 15px}
 
@@ -41,7 +41,6 @@
   .hero-img{display:block;position:relative;border-radius:18px;overflow:hidden;line-height:0;
        box-shadow:0 8px 20px rgba(16,70,50,.12);border:1px solid rgba(14,124,90,.10)}
   .hero-img img{display:block;width:100%;height:155px;object-fit:cover;object-position:center 48%}
-  .hero-hint{margin:6px 2px 0;font-size:12px;color:var(--muted);text-align:center;font-weight:600}
   h1{font-size:24px;line-height:1.4;font-weight:800;color:var(--ink);letter-spacing:-1px;margin:14px 2px 8px}
   h1 .soft{display:block;font-size:15px;font-weight:700;color:var(--muted);letter-spacing:-0.4px;margin-top:6px;line-height:1.6}
 
@@ -67,7 +66,13 @@
   .price-line .was{font-size:12.5px;color:var(--muted);text-decoration:line-through}
   .price-line .off{font-size:11px;font-weight:800;color:#C2410C;background:#FFF1E8;border:1px solid #F7D9C4;border-radius:999px;padding:0 6px;line-height:1.6}
   .deal .meta{margin:2px 0 0;font-size:11.5px;color:var(--muted);line-height:1.4}
-  .deal .btn{min-height:42px;padding:0 14px;font-size:14px;border-radius:12px;flex:0 0 auto;white-space:nowrap;box-shadow:0 5px 12px rgba(14,124,90,.22)}
+  .deal.closed{background:linear-gradient(165deg,#FFFFFF,#F7F9F8);border-color:var(--line2)}
+  .deal.closed .name{font-size:14.5px;line-height:1.5;margin:0 0 4px}
+  .deal.closed .meta{font-size:12.5px;line-height:1.6;color:var(--ink2)}
+  .deal.closed .meta b{color:var(--green-d);font-weight:800}
+  .closed-badge{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:0 12px;
+       border-radius:11px;background:#EFF2F1;border:1px solid #DDE4E1;color:#5C6E66;
+       font-size:13px;font-weight:800;letter-spacing:-0.4px;white-space:nowrap}
 
   /* ---------- buttons ---------- */
   .btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:58px;padding:0 18px;
@@ -160,40 +165,24 @@
   footer{padding:22px 4px 8px;font-size:13px;color:var(--muted);line-height:1.9;text-align:center}
   footer b{color:var(--ink2)}
 
-  /* ---------- fixed buy bar ---------- */
-  .fixed-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;
-       background:rgba(244,248,245,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-       border-top:1px solid var(--line2);padding:10px 14px calc(10px + env(safe-area-inset-bottom));
-       transform:translateY(110%);transition:transform .25s ease}
-  .fixed-bar.on{transform:translateY(0)}
-  .fixed-bar .in{max-width:600px;margin:0 auto;display:flex;align-items:center;gap:12px}
-  .fixed-bar .txt{flex:1;font-size:13px;line-height:1.5;color:var(--muted);font-weight:700}
-  .fixed-bar .txt b{display:block;font-size:15px;color:var(--green-d);letter-spacing:-0.4px}
-  .fixed-bar .btn{min-height:50px;font-size:15.5px;padding:0 16px;flex:0 0 auto;box-shadow:0 6px 14px rgba(14,124,90,.24)}
 </style>
 </head>
 <body>
 
 <div class="wrap">
-  <div class="eyebrow"><i></i>바빠맘 2차 공구 연장 <i class="dot-amber"></i>오늘(12/16) 낮 12시까지</div>
+  <div class="eyebrow"><i class="dot-amber"></i>바빠맘 2차 공구 마감</div>
 
-  <div class="card deal">
+  <div class="card deal closed">
     <div class="left">
-      <p class="name">펀칭슬라이드 제본기 · 30공</p>
-      <div class="price-line">
-        <span class="now">48,900원</span>
-        <span class="was">79,000원</span>
-        <span class="off">38%</span>
-      </div>
-      <p class="meta">전 옵션 무료배송 · 최대 77,900원</p>
+      <p class="name">펀칭슬라이드 제본기 · 30공 — 이번 공구는 마감됐어요</p>
+      <p class="meta">다음 공구 일정은 인스타그램 <b>@busy_m.o.m</b>에서 가장 먼저 알려드려요.</p>
     </div>
-    <a class="btn" href="https://mkt.shopping.naver.com/link/69b108d39b7f880ecd682812" target="_blank" rel="noopener">구매하기 <span class="ar">→</span></a>
+    <span class="closed-badge">공구 마감</span>
   </div>
 
-  <a class="hero-img" href="https://mkt.shopping.naver.com/link/69b108d39b7f880ecd682812" target="_blank" rel="noopener">
+  <div class="hero-img">
     <img src="img/hero.jpg" width="900" height="900" alt="펀칭슬라이드 제본기와 타공한 종이" />
-  </a>
-  <div class="hero-hint">배너를 누르면 구매 페이지로 바로 이동해요</div>
+  </div>
 
   <div class="card">
     <h2>제본기가 왜 필요한가요?</h2>
@@ -363,7 +352,7 @@
   <div class="card">
     <h2>공구 안내</h2>
     <div class="info">
-      <div><span class="k">기간</span><span class="v"><strong>12/16(수) 낮 12시까지</strong><br />오늘 정오에 마감돼요</span></div>
+      <div><span class="k">기간</span><span class="v"><strong>12/11(금) ~ 12/14(월)</strong><br />딱 4일만 이 가격이에요</span></div>
       <div><span class="k">가격</span><span class="v">48,900원부터 (정가 79,000원)</span></div>
       <div><span class="k">배송</span><span class="v">전 옵션 무료배송<br />13시 이전 결제 시 당일 출발</span></div>
       <div><span class="k">구매</span><span class="v">네이버 스마트스토어<br />메타블록스 공식 스토어</span></div>
@@ -422,19 +411,13 @@
       둘 다 써보고 싶으시면 <b>옵션 4</b>를 제일 많이 고르시더라구요.
     </div>
 
-    <div class="btn-wrap">
-      <a class="btn" href="https://mkt.shopping.naver.com/link/69b108d39b7f880ecd682812" target="_blank" rel="noopener">옵션 고르고 구매하기 <span class="ar">→</span></a>
-    </div>
-    <p class="btn-sub">결제 전에 옵션에서 구성 한 번 더 확인해 주세요.</p>
+    <p class="btn-sub">이번 공구는 마감됐어요. 다음 공구 일정은 인스타그램 <strong>@busy_m.o.m</strong>에서 알려드릴게요.</p>
   </div>
 
   <div class="card final">
-    <h2>이 가격은 오늘 낮 12시까지예요</h2>
-    <p>한 번 사면 유치원부터 대학까지 쭉 쓰는 물건인데,<br />이 가격은 <strong>오늘(12/16) 낮 12시까지만</strong>이에요.</p>
-    <div class="btn-wrap">
-      <a class="btn" href="https://mkt.shopping.naver.com/link/69b108d39b7f880ecd682812" target="_blank" rel="noopener">공구가로 구매하기 <span class="ar">→</span></a>
-    </div>
-    <p class="btn-sub">결제 전에 옵션에서 구성을 확인해 주세요.</p>
+    <h2>이번 2차 공구는 마감됐어요</h2>
+    <p>한 번 사면 유치원부터 대학까지 쭉 쓰는 물건인데,<br />이번 공구는 <strong>12/14(월)까지만</strong> 열렸어요.</p>
+    <p class="btn-sub">다음 공구 일정은 인스타그램 <strong>@busy_m.o.m</strong>에서 가장 먼저 알려드려요.</p>
   </div>
 
   <footer>
@@ -444,55 +427,5 @@
   </footer>
 </div>
 
-<div class="fixed-bar" id="fixedBar">
-  <div class="in">
-    <div class="txt"><b>48,900원부터</b>오늘(12/16) 낮 12시까지</div>
-    <a class="btn" href="https://mkt.shopping.naver.com/link/69b108d39b7f880ecd682812" target="_blank" rel="noopener">구매하기</a>
-  </div>
-</div>
-
-<script>
-  /* 2026-12-16 12:00(정오) 이후에는 구매 링크·고정바를 자동으로 닫아요 */
-  (function(){
-    var DEADLINE = new Date('2026-12-16T12:00:00+09:00').getTime();
-    if (Date.now() < DEADLINE) return;
-
-    var links = document.querySelectorAll('a[href*="69b108d39b7f880ecd682812"]');
-    for (var i = 0; i < links.length; i++){
-      var a = links[i];
-      a.removeAttribute('href');
-      a.removeAttribute('target');
-      a.style.pointerEvents = 'none';
-      a.style.opacity = '0.5';
-      if (a.classList.contains('btn')) a.textContent = '공구 마감';
-    }
-
-    var hint = document.querySelector('.hero-hint');
-    if (hint) hint.textContent = '이번 공구는 마감됐어요';
-
-    var eb = document.querySelector('.eyebrow');
-    if (eb) eb.innerHTML = '<i class="dot-amber"></i>바빠맘 2차 공구 마감';
-
-    var bar = document.getElementById('fixedBar');
-    if (bar) bar.style.display = 'none';
-  })();
-</script>
-<script>
-  (function(){
-    var bar = document.getElementById('fixedBar');
-    if (!bar) return;
-    var tick = false;
-    function upd(){
-      var y = window.scrollY || window.pageYOffset || 0;
-      if (y > 420) bar.classList.add('on');
-      else bar.classList.remove('on');
-      tick = false;
-    }
-    window.addEventListener('scroll', function(){
-      if (!tick){ tick = true; window.requestAnimationFrame(upd); }
-    }, {passive:true});
-    upd();
-  })();
-</script>
 </body>
 </html>

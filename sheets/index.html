@@ -199,124 +199,6 @@
     .dv-cap .s{font-size:12px}
   }
 
-  /* ---------- 제본기 공구 배너 (12/16 낮 12시 마감) · 다빈치 배너와 같은 크기감 ---------- */
-  .pc-deal{margin:15px 0 2px}
-  .pc-dealbar{
-    display:flex;align-items:center;gap:6px;flex-wrap:wrap;
-    padding:3px 3px 9px;font-size:12px;font-weight:800;letter-spacing:-0.3px;color:var(--ink);
-  }
-  .pc-dealbar i{width:7px;height:7px;border-radius:50%;background:#0E7C5A;display:block;flex:0 0 auto}
-  .pc-dealbar .when{color:#0A6A4C;font-weight:900}
-  .pc-card{
-    display:flex;align-items:center;justify-content:space-between;gap:10px;
-    background:linear-gradient(165deg,#FFFFFF,#F2FAF6);
-    border:1px solid #C9E7D9;border-radius:18px;padding:12px 13px;margin:0 0 10px;
-    box-shadow:0 6px 18px rgba(14,124,90,.10);
-    text-decoration:none;color:var(--ink);
-  }
-  .pc-card:active{transform:scale(.995)}
-  .pc-left{min-width:0;flex:1 1 auto;display:block}
-  .pc-name{display:block;font-size:13.5px;font-weight:800;color:#14261F;letter-spacing:-0.4px;line-height:1.3;margin:0 0 3px}
-  .pc-price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
-  .pc-price .now{font-size:21px;font-weight:900;color:#0A5F45;letter-spacing:-0.8px;line-height:1.15}
-  .pc-price .off{
-    font-size:10.5px;font-weight:900;color:#8A2B0A;background:#FFE8D6;border:1px solid #F7CFB0;
-    border-radius:999px;padding:0 7px;line-height:1.6;align-self:center;letter-spacing:-0.2px;
-  }
-  .pc-price .ship{font-size:11.5px;font-weight:700;color:#7A6E62;letter-spacing:-0.2px}
-  .pc-btn{
-    flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:5px;
-    min-height:46px;padding:0 15px;border-radius:14px;
-    background:linear-gradient(135deg,#12996E 0%,#0E7C5A 55%,#0A6A4C 100%);
-    color:#fff;font-size:14.5px;font-weight:900;letter-spacing:-0.4px;white-space:nowrap;
-    box-shadow:0 7px 16px rgba(14,124,90,.26);
-  }
-  .pc-btn .ar{font-size:13px;opacity:.95}
-  .pc-hero{
-    position:relative;display:block;line-height:0;
-    border-radius:18px;overflow:hidden;background:#fff;
-    border:1px solid #DCEFE4;box-shadow:0 8px 20px rgba(20,80,55,.13);
-  }
-  .pc-hero img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 54%;background:#fff}
-  .pc-hero .pc-shade{
-    position:absolute;inset:0;z-index:1;pointer-events:none;
-    background:linear-gradient(180deg,rgba(6,42,30,.22) 0%,rgba(6,42,30,.06) 26%,rgba(6,42,30,0) 52%);
-  }
-  .pc-cap{
-    position:absolute;top:12px;left:50%;transform:translateX(-50%);z-index:2;
-    width:max-content;max-width:calc(100% - 24px);
-    padding:9px 14px 10px;border-radius:16px;
-    background:rgba(255,255,255,.94);
-    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
-    border:1px solid rgba(14,124,90,.22);
-    box-shadow:0 5px 14px rgba(10,60,42,.20);
-    text-align:center;line-height:1.25;
-  }
-  .pc-cap .t{display:block;color:#0A5F45;font-size:17px;font-weight:900;letter-spacing:-0.65px;line-height:1.3}
-  .pc-cap .s{display:block;margin-top:4px;color:#3D6B58;font-size:13.5px;font-weight:800;letter-spacing:-0.4px;line-height:1.4}
-  .pc-hint{margin:6px 2px 0;font-size:11.5px;color:var(--muted);text-align:center;font-weight:700}
-  @media (max-width:374px){
-    .pc-dealbar{font-size:11.5px;gap:5px}
-    .pc-card{padding:10px 11px;gap:8px}
-    .pc-name{font-size:12.5px}
-    .pc-price .now{font-size:19px}
-    .pc-price .ship{font-size:10.5px}
-    .pc-btn{min-height:44px;padding:0 12px;font-size:13.5px;border-radius:12px;gap:3px}
-    .pc-cap{top:10px;padding:8px 12px 9px;border-radius:15px}
-    .pc-cap .t{font-size:16.5px}
-    .pc-cap .s{font-size:13px}
-  }
-  @media (max-width:340px){
-    .pc-btn{min-height:42px;padding:0 10px;font-size:13px}
-    .pc-cap .t{font-size:15px}
-    .pc-cap .s{font-size:12px}
-  }
-
-  /* ---------- 학습지 리스트 중간 제본기 안내 카드 (12/16 낮 12시 마감) ---------- */
-  .punch-mid{
-    margin:11px 0;padding:13px 14px 14px;
-    background:linear-gradient(165deg,#FFFFFF,#F1FAF5);
-    border:1px solid #C9E7D9;border-radius:var(--radius);
-    box-shadow:0 5px 16px rgba(14,124,90,.10);
-  }
-  .pm-tag{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:900;color:#0A6A4C;letter-spacing:-0.2px}
-  .pm-tag i{width:7px;height:7px;border-radius:50%;background:#0E7C5A;display:block;flex:0 0 auto}
-  .pm-title{margin:7px 0 0;font-size:15px;font-weight:800;color:#14261F;line-height:1.62;letter-spacing:-0.45px}
-  .pm-title b{color:#0A6A4C;font-weight:900}
-  .pm-card{
-    display:flex;align-items:center;justify-content:space-between;gap:9px;
-    margin-top:11px;padding:10px 11px;border-radius:14px;
-    background:#fff;border:1px solid #DCEFE4;
-    text-decoration:none;color:var(--ink);
-  }
-  .pm-card:active{transform:scale(.995)}
-  .pm-left{min-width:0;flex:1 1 auto;display:block}
-  .pm-name{display:block;font-size:12.5px;font-weight:800;color:#14261F;letter-spacing:-0.4px;line-height:1.3;margin:0 0 2px}
-  .pm-price{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap}
-  .pm-price .now{font-size:18px;font-weight:900;color:#0A5F45;letter-spacing:-0.6px;line-height:1.15}
-  .pm-price .off{
-    font-size:10.5px;font-weight:900;color:#8A2B0A;background:#FFE8D6;border:1px solid #F7CFB0;
-    border-radius:999px;padding:0 6px;line-height:1.6;align-self:center;letter-spacing:-0.2px;
-  }
-  .pm-price .ship{font-size:11px;font-weight:700;color:#7A6E62;letter-spacing:-0.2px}
-  .pm-btn{
-    flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:4px;
-    min-height:40px;padding:0 12px;border-radius:12px;
-    background:linear-gradient(135deg,#12996E 0%,#0E7C5A 55%,#0A6A4C 100%);
-    color:#fff;font-size:13.5px;font-weight:900;letter-spacing:-0.4px;white-space:nowrap;
-    box-shadow:0 5px 12px rgba(14,124,90,.22);
-  }
-  .pm-btn .ar{font-size:12.5px;opacity:.95}
-  @media (max-width:374px){
-    .punch-mid{padding:12px 12px 13px}
-    .pm-title{font-size:14.5px}
-    .pm-card{padding:9px 10px;gap:7px}
-    .pm-name{font-size:12px}
-    .pm-price .now{font-size:17px}
-    .pm-price .ship{font-size:10.5px}
-    .pm-btn{min-height:38px;padding:0 10px;font-size:13px;border-radius:11px;gap:3px}
-  }
-
 </style>
 </head>
 <body>
@@ -327,26 +209,6 @@
     <h1>유치원~중등 무료 학습지 모음</h1>
     <p class="sub">바빠맘이 직접 확인하고 고른 13곳</p>
     <p class="intro">학습지 사려다 멈춘 적 있으시죠. 프린트만 하면 되는 곳들만 모았어요.<br />아이가 갑자기 숙제를 들고 올 때 <b>열어 쓰기 좋아요</b>.</p>
-
-    <div class="pc-deal" id="punch-deal-banner">
-      <div class="pc-dealbar"><i></i><span>제본기 공구</span><span class="when">오늘(12/16) 낮 12시까지 연장</span></div>
-      <a class="pc-card" href="https://mkt.shopping.naver.com/link/69b108d39b7f880ecd682812" target="_blank" rel="noopener noreferrer" aria-label="펀칭슬라이드 제본기 · 48,900원 구매 페이지로 이동">
-        <span class="pc-left">
-          <span class="pc-name">펀칭슬라이드 제본기 · 30공</span>
-          <span class="pc-price"><span class="now">48,900원</span><span class="off">38%</span><span class="ship">전 옵션 무료배송</span></span>
-        </span>
-        <span class="pc-btn">구매하기 <span class="ar">→</span></span>
-      </a>
-      <a class="pc-hero" href="https://mkt.shopping.naver.com/link/69b108d39b7f880ecd682812" target="_blank" rel="noopener noreferrer" aria-label="펀칭슬라이드 제본기 상품 사진 · 구매 페이지로 이동">
-        <img src="https://wlfod15.github.io/jongga-scanner/punch/img/hero.jpg" width="900" height="900" alt="펀칭슬라이드 제본기와 타공한 종이" loading="lazy" decoding="async" />
-        <span class="pc-shade"></span>
-        <span class="pc-cap">
-          <span class="t">프린트한 학습지, 한 권으로 묶어 두세요</span>
-          <span class="s">문제집 1권 타공 5분 · 제본 10분이면 끝나요</span>
-        </span>
-      </a>
-      <div class="pc-hint">배너를 누르면 구매 페이지로 바로 이동해요</div>
-    </div>
 
     <div class="dv-deal">
       <div class="dv-dealbar"><i></i><span>바빠맘 공구</span><i class="dot-amber"></i><span class="when">12/21(월) 예약 순차 발송</span></div>
@@ -398,30 +260,6 @@
 </main>
 
 <script>
-/* ---------- 제본기 공구 배너·중간 카드: 2026-12-16 12:00(KST) 이후 자동 숨김 ---------- */
-var PUNCH_DEADLINE = new Date("2026-12-16T12:00:00+09:00").getTime();
-var punchExpired = Date.now() >= PUNCH_DEADLINE;
-function hidePunchDeals(){
-  var banner = document.getElementById("punch-deal-banner");
-  if(banner) banner.style.display = "none";
-  var mids = document.querySelectorAll("[data-punch-deadline]");
-  for(var i=0;i<mids.length;i++){ mids[i].style.display = "none"; }
-}
-(function(){
-  var banner = document.getElementById("punch-deal-banner");
-  if(punchExpired){ hidePunchDeals(); }
-  if(!banner) return;
-  if(!punchExpired){
-    var timer = setInterval(function(){
-      if(Date.now() >= PUNCH_DEADLINE){
-        punchExpired = true;
-        hidePunchDeals();
-        clearInterval(timer);
-      }
-    }, 15000);
-  }
-})();
-
 const SITES = [
   {
     name:"모두매쓰", url:"https://www.modoo-math.com/",
@@ -570,29 +408,8 @@ function badgeHtml(b){
   return `<span class="badge ${cls}">${b.label}</span>`;
 }
 
-function punchMidHtml(){
-  return `
-    <div class="punch-mid" data-punch-deadline>
-      <span class="pm-tag"><i></i>제본기 공구 · 오늘(12/16) 낮 12시까지 연장</span>
-      <p class="pm-title">출력 후 제본기와 바인더링으로 정리하면 <b>문제집 완성</b>이라 간편해요</p>
-      <a class="pm-card" href="https://mkt.shopping.naver.com/link/69b108d39b7f880ecd682812" target="_blank" rel="noopener noreferrer" aria-label="펀칭슬라이드 제본기 · 48,900원 구매 페이지로 이동">
-        <span class="pm-left">
-          <span class="pm-name">펀칭슬라이드 제본기 · 30공</span>
-          <span class="pm-price"><span class="now">48,900원</span><span class="off">38%</span><span class="ship">전 옵션 무료배송</span></span>
-        </span>
-        <span class="pm-btn">보러 가기 <span class="ar">→</span></span>
-      </a>
-    </div>`;
-}
-
 function render(){
   const list = SITES.filter(matches);
-  const showMid = !punchExpired && !query && (ageKey==="all" || ageKey==="elementary");
-  let midPos = -1;
-  if(showMid && list.length > 3){
-    const anchor = list.findIndex(s=>s.name==="육아크루 초등 PDF 109종");
-    midPos = anchor >= 0 ? anchor + 1 : Math.min(7, list.length);
-  }
   elList.innerHTML = list.length ? list.map((s,i)=>{
     const idx = SITES.indexOf(s)+1;
     return `
@@ -610,7 +427,7 @@ function render(){
       <p class="desc">${s.desc}</p>
       <div class="tags">${s.subjects.map(t=>`<span class="tag">${t}</span>`).join("")}</div>
       <a class="go" href="${s.url}" target="_blank" rel="noopener noreferrer">사이트 바로 가기 <span class="ar">→</span></a>
-    </article>` + (i+1===midPos ? punchMidHtml() : "");
+    </article>`;
   }).join("") : `
     <div class="empty">
       <b>조건에 맞는 곳이 없어요</b>
