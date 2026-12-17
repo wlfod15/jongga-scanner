@@ -147,15 +147,15 @@
   .prep .chips{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 11px}
   .prep .chips span{font-size:11.5px;font-weight:800;color:var(--ink2);background:#F7F2E9;
     border:1px solid var(--line);border-radius:7px;padding:3px 8px;letter-spacing:-0.2px}
-  .prep p{margin:0;font-size:12.5px;font-weight:700;color:var(--ink2);line-height:1.75;letter-spacing:-0.2px;display:flex;gap:7px}
+  .prep p{position:relative;margin:0;padding-left:11px;font-size:12.5px;font-weight:700;color:var(--ink2);line-height:1.75;letter-spacing:-0.2px}
   .prep p + p{margin-top:6px}
-  .prep p::before{content:"";flex:0 0 auto;width:4px;height:4px;border-radius:50%;background:var(--line2);margin-top:9px}
+  .prep p::before{content:"";position:absolute;left:0;top:9px;width:4px;height:4px;border-radius:50%;background:var(--line2)}
 
   .cautions{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:13px 15px;
     box-shadow:0 3px 12px rgba(96,66,40,.04)}
-  .cautions p{margin:0;font-size:13px;font-weight:700;color:var(--ink2);line-height:1.7;letter-spacing:-0.2px;display:flex;gap:8px}
+  .cautions p{position:relative;margin:0;padding-left:13px;font-size:13px;font-weight:700;color:var(--ink2);line-height:1.7;letter-spacing:-0.2px}
   .cautions p + p{margin-top:8px}
-  .cautions p::before{content:"";flex:0 0 auto;width:5px;height:5px;border-radius:50%;background:var(--line2);margin-top:9px}
+  .cautions p::before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--line2)}
   .cautions b{color:var(--ink)}
 
   .ask{
