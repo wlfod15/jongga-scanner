@@ -39,49 +39,6 @@
   body.locked{overflow:hidden}
   .container{max-width:520px;margin:0 auto;padding:10px 16px 0}
 
-  /* ---------- 상단 공구 안내: 상태줄 + 구매 카드 + 상품 사진 ---------- */
-  .dealbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;
-    padding:3px 3px 9px;font-size:12px;font-weight:800;letter-spacing:-0.3px;color:var(--ink)}
-  .dealbar i{width:7px;height:7px;border-radius:50%;background:#C1350E;display:block;flex:0 0 auto}
-  .dealbar i.dot-amber{background:#F0A32E}
-  .dealbar .when{color:var(--muted);font-weight:700}
-  .deal{
-    display:flex;align-items:center;justify-content:space-between;gap:10px;
-    background:linear-gradient(165deg,#FFFFFF,#FFF6EC);
-    border:1px solid #F3DCC8;border-radius:18px;
-    padding:12px 13px;margin:0 0 10px;
-    box-shadow:0 6px 18px rgba(150,70,20,.10);
-    text-decoration:none;color:var(--ink);
-  }
-  .deal:active{transform:scale(.995)}
-  .deal-left{min-width:0;flex:1}
-  .deal-name{font-size:13.5px;font-weight:800;letter-spacing:-0.4px;line-height:1.3;margin:0 0 3px;color:var(--ink)}
-  .deal-price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
-  .deal-price .now{font-size:21px;font-weight:900;color:#BF350C;letter-spacing:-0.8px;line-height:1.15}
-  .deal-price .off{font-size:10.5px;font-weight:900;color:#3A2A0A;background:#FFD24A;border-radius:999px;
-    padding:1px 7px;line-height:1.5;letter-spacing:-0.2px;align-self:center}
-  .deal-meta{margin:3px 0 0;font-size:11.5px;font-weight:700;color:#7A6E62;line-height:1.4}
-  .deal-btn{
-    flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:5px;
-    min-height:46px;padding:0 15px;border-radius:14px;
-    background:linear-gradient(135deg,#D8451B 0%,#C1350E 60%,#A82C09 100%);
-    color:#fff;font-size:14.5px;font-weight:900;letter-spacing:-0.4px;white-space:nowrap;
-    box-shadow:0 7px 16px rgba(180,60,15,.30);
-  }
-  .hero-img{position:relative;display:block;border-radius:16px;overflow:hidden;line-height:0;background:#fff;
-    box-shadow:0 8px 20px rgba(140,90,45,.13);border:1px solid #EFE4D6}
-  .hero-img img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#fff}
-  /* 책 사진 위에 얹히는 문구 (반투명 화이트 필) */
-  .hero-cap{position:absolute;top:11px;left:50%;transform:translateX(-50%);z-index:2;
-    max-width:calc(100% - 20px);padding:7px 13px;border-radius:999px;
-    background:rgba(255,255,255,.92);
-    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
-    border:1px solid rgba(193,53,14,.20);
-    box-shadow:0 4px 12px rgba(70,40,10,.18);
-    color:#B32F0B;font-size:15px;font-weight:900;letter-spacing:-0.55px;line-height:1.25;
-    text-align:center;white-space:nowrap;word-break:keep-all}
-  .hero-hint{margin:6px 2px 12px;font-size:11.5px;color:var(--muted);text-align:center;font-weight:700}
-
   /* ---------- header ---------- */
   .topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:11px}
   .brand{display:flex;align-items:center;gap:10px;min-width:0}
@@ -229,39 +186,12 @@
     .head-actions{margin-left:auto}
   }
   @media (max-width:350px){
-    .deal{padding:10px 11px;gap:8px}
-    .deal-name{font-size:12.5px}
-    .deal-price .now{font-size:19px}
-    .deal-btn{min-height:42px;padding:0 11px;font-size:13px;border-radius:12px;gap:3px}
-    .dealbar{font-size:11px;gap:5px}
-    .hero-img img{aspect-ratio:3/2}
-    .hero-cap{top:7px;font-size:13.5px;padding:5px 10px;letter-spacing:-0.6px}
     .card-name{font-size:12.5px}
   }
 </style>
 </head>
 <body>
 <div class="container">
-
-  <!-- 상단 공구 안내 (다빈치 테마 위인전 60권 세트) -->
-  <div class="dealbar">
-    <i></i><span>바빠맘 공구</span><i class="dot-amber"></i><span class="when">12/21(월) 예약 순차 발송</span>
-  </div>
-
-  <a class="deal" href="https://mkt.shopping.naver.com/link/6aec57d6ea1f7f2ad9085132" target="_blank" rel="noopener noreferrer" aria-label="다빈치 테마 위인전 60권 세트 구매 페이지로 이동">
-    <span class="deal-left">
-      <span class="deal-name">다빈치 테마 위인전 · 60권 세트</span>
-      <span class="deal-price"><span class="now">59,000원</span><span class="off">특가</span></span>
-      <span class="deal-meta">전 권 무료배송 · 권당 983원꼴</span>
-    </span>
-    <span class="deal-btn">구매하기 <span class="ar">→</span></span>
-  </a>
-
-  <a class="hero-img" href="https://mkt.shopping.naver.com/link/6aec57d6ea1f7f2ad9085132" target="_blank" rel="noopener noreferrer" aria-label="다빈치 테마 위인전 60권 세트 상품 사진 · 구매 페이지로 이동">
-    <img src="davinci-cover.jpg" width="700" height="700" alt="나우에듀 다빈치 테마 위인전 60권 세트" loading="eager" decoding="async" />
-    <span class="hero-cap">세상에서 가장 얇고 쉬운 초등 위인전</span>
-  </a>
-  <div class="hero-hint">배너를 누르면 구매 페이지로 바로 이동해요</div>
 
   <div class="topbar">
     <div class="brand">
